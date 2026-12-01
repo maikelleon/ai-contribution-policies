@@ -6,7 +6,7 @@ The repository holds the registry of rules, the codes, the monthly series, the a
 
 ## Contents
 
-- `registry/`: candidate artifacts (`candidate_artifacts.csv`); rule-stating artifacts with the introducing commit, the commit day, the day the rule reached the default branch, and the basis of that date (`rule_artifacts.csv`); repositories with adoption day, family, content of the first rule, and onset (`repositories.csv`, the treatment table of the analysis); the date corrections of the audit and of the final scan, the landing audit (and its check for the artifacts added or extracted at the final scan), the onset dates, and the screened titles of the onset search; the units of the exploratory analysis, kept for the sensitivity row (`exploratory_units.csv`); and the full text of 186 rule-stating artifacts at the version dated in the registry (`texts/`).
+- `registry/`: candidate artifacts (`candidate_artifacts.csv`); rule-stating artifacts with the introducing commit, the commit day, the day the rule reached the default branch, and the basis of that date (`rule_artifacts.csv`); repositories with adoption day, family, content of the first rule, and onset (`repositories.csv`, the treatment table of the analysis, built from the adjudicated codes), and the same table built from the first coding, on which the placebo runs were made before the adjudicated codes existed (`repositories_first_coding.csv`); the date corrections of the audit and of the final scan, the landing audit (and its check for the artifacts added or extracted at the final scan), the onset dates, and the screened titles of the onset search; the units of the exploratory analysis, kept for the sensitivity row (`exploratory_units.csv`); and the full text of 186 rule-stating artifacts at the version dated in the registry (`texts/`).
 - `coding/`: the codebook; the first coding of every artifact; the second coding of relevance, stance, and disclosure for the artifacts that set or could set a family; agreement (Krippendorff's alpha); the adjudication log; the adjudicated codes; and the comparison with the public codes of Hora, Robbes, and Zacchiroli (2026), on the adjudicated codes (reported in the article) and on the first coding.
 - `sources/`: candidate lists (community lists of AI policies; press, surveys, and project announcements; popular repositories in eleven programming languages) and the search terms.
 - `series/`: the monthly accepted-work panel with the columns the study uses (`accepted_work_panel.csv.gz`); author-month commits with every identity replaced by a salted hash whose salt is withheld, with a flag for the accounts of AI coding agents identified from the identity strings before hashing (`author_months.csv.gz`); the sample group of each repository (`repository_groups.tsv`); and the share of commits made by the most active automation account (`repository_automation_share.csv`). No pull-request measure is included.
@@ -22,11 +22,11 @@ The code needs Python 3 with numpy, pandas, and scipy (openpyxl for the coding s
 python3 analysis/prepare_inputs.py
 export ACCEPTED_WORK_DATA=work
 python3 analysis/run_accepted_work.py --flow-only --treatment registry/repositories.csv
-python3 analysis/run_accepted_work.py --dry-run --light --seed-placebo 64 --B 199 --R 199 --treatment registry/repositories.csv
+python3 analysis/run_accepted_work.py --dry-run --light --seed-placebo 64 --B 199 --R 199 --treatment registry/repositories_first_coding.csv
 python3 analysis/run_accepted_work.py --confirm 5999564a48566031be9eca8a828ea77716cf241bf2e28c6b7202199e63ae6486 --extracted 2026-11-10 --treatment registry/repositories.csv
 ```
 
-The first command lays out the series in `work/` as the scripts read them. The next three reproduce the sample counts, placebo run 64 (any seed k from 1 to 100 reproduces placebo run k), and every estimate of the article; outputs are written to `out/`. The estimation run takes about an hour on two cores.
+The first command lays out the series in `work/` as the scripts read them. The next three reproduce the sample counts, placebo run 64 (any seed k from 1 to 100 reproduces placebo run k; the placebo runs use the treatment table of the first coding, as they were made before adjudication), and every estimate of the article; outputs are written to `out/`. The estimation run takes about an hour on two cores.
 
 ## License
 
