@@ -1,0 +1,40 @@
+repo,their_name,their_kind,their_date,their_date_source,our_id,our_kind,our_date,kind_matched,deontic_ours,deontic_theirs,disclosure_ours,disclosure_theirs,accountability_ours,accountability_theirs
+kubernetes/community,Kubernetes,dedicated,2026-04-14,top10k pushedAt,A075,targeted,2025-05-08,False,conditional,conditional,not mandatory,mandatory,1,1
+sharkdp/fd,sharkdp/fd,shared,2026-07-15,commit in their URL,A142,shared,2026-04-14,True,conditional,conditional,mandatory,mandatory,1,1
+meilisearch/meilisearch,meilisearch/meilisearch,shared,2026-07-15,commit in their URL,A092,shared,2026-01-19,True,conditional,conditional,mandatory,mandatory,1,1
+torvalds/linux,Linux Kernel,dedicated,2026-04-07,top10k pushedAt,A153,dedicated,2025-12-23,True,conditional,conditional,mandatory,mandatory,1,1
+webpack/webpack,webpack/webpack,agent_file,2026-07-15,commit in their URL,A233,agent_file,2026-03-14,True,conditional,conditional,not mandatory,mandatory,0,1
+envoyproxy/envoy,envoyproxy/envoy,shared,2026-07-15,commit in their URL,A034,shared,2025-12-01,True,conditional,conditional,not mandatory,mandatory,1,1
+caddyserver/caddy,caddyserver/caddy,shared,2026-07-15,commit in their URL,A015,shared,2023-04-10,True,conditional,conditional,not mandatory,mandatory,1,1
+go-gitea/gitea,go-gitea/gitea,shared,2026-07-15,commit in their URL,A048,shared,2026-02-21,True,conditional,conditional,not mandatory,mandatory,1,1
+Homebrew/brew,homebrew/brew,shared,2026-07-15,commit in their URL,A060,shared,2026-01-16,True,conditional,conditional,mandatory,mandatory,1,1
+llvm/llvm-project,LLVM,dedicated,,unknown,A082,dedicated,2026-01-16,True,conditional,conditional,not mandatory,mandatory,1,1
+duckdb/duckdb,duckdb/duckdb,dedicated,2026-07-15,commit in their URL,A032,dedicated,2026-06-03,True,conditional,conditional,not mandatory,not mandatory,1,1
+matplotlib/matplotlib,Matplotlib,dedicated,2026-04-01,top10k pushedAt,A087,targeted,2024-06-03,False,conditional,conditional,not mandatory,not mandatory,0,1
+astropy/astropy-project,Astropy,dedicated,,unknown,A008,dedicated,2026-02-09,True,conditional,conditional,not mandatory,not mandatory,1,1
+ReactiveX/RxJava,reactivex/rxjava,shared,2026-07-13,commit in their URL,A134,shared,2026-02-23,True,conditional,conditional,not mandatory,not mandatory,1,1
+psf/requests,psf/requests,dedicated,2026-07-09,commit in their URL,A116,dedicated,2026-05-31,True,conditional,conditional,not mandatory,not mandatory,1,1
+python/devguide,Python (devguide),dedicated,,unknown,A128,dedicated,2026-05-20,True,conditional,conditional,not mandatory,not mandatory,1,1
+python-attrs/attrs,python-attrs,dedicated,2026-03-30,top10k pushedAt,A125,dedicated,2026-02-21,True,conditional,conditional,not mandatory,not mandatory,1,1
+block/goose,block/goose,shared,2026-07-15,commit in their URL,A013,shared,2025-09-26,True,conditional,conditional,not mandatory,not mandatory,1,1
+github/spec-kit,github/spec-kit,shared,2026-07-15,commit in their URL,A045,shared,2025-09-20,True,conditional,conditional,not mandatory,mandatory,0,0
+ghostty-org/ghostty,ghostty-org/ghostty,dedicated,2026-07-15,commit in their URL,A044,dedicated,2026-01-22,True,conditional,conditional,mandatory,mandatory,1,0
+x64dbg/x64dbg,x64dbg/x64dbg,shared,2026-07-13,commit in their URL,A159,shared,2026-06-26,True,conditional,conditional,not mandatory,mandatory,1,0
+scikit-learn/scikit-learn,scikit-learn,dedicated,2026-03-30,top10k pushedAt,A223,agent_file,2025-10-30,False,conditional,conditional,mandatory,mandatory,0,0
+ggml-org/llama.cpp,ggml-org/llama.cpp,shared,2026-07-15,commit in their URL,A041,shared,2025-12-29,True,ban,conditional,mandatory,mandatory,1,0
+aristocratos/btop,aristocratos/btop,shared,2026-07-15,commit in their URL,A006,shared,2025-12-04,True,conditional,conditional,mandatory,mandatory,1,0
+pola-rs/polars,pola-rs/polars,dedicated,2026-07-15,commit in their URL,A113,dedicated,2026-01-26,True,conditional,conditional,mandatory,mandatory,1,0
+yt-dlp/yt-dlp,yt-dlp/yt-dlp,shared,2026-07-14,commit in their URL,A160,shared,2025-09-21,True,ban,ban,not mandatory,not mandatory,0,0
+servo/book,Servo,dedicated,,unknown,A141,targeted,2025-12-06,False,ban,ban,not mandatory,not mandatory,0,0
+teamtype/teamtype,Teamtype,dedicated,,unknown,A150,shared,2026-02-18,False,conditional,ban,mandatory,not mandatory,1,0
+alacritty/alacritty,alacritty/alacritty,shared,2026-07-14,commit in their URL,A001,shared,2026-05-23,True,ban,ban,mandatory,not mandatory,0,0
+gentoo/gentoo,Gentoo,dedicated,,unknown,A039,shared,2024-05-01,False,ban,ban,mandatory,not mandatory,0,0
+nothings/stb,nothings/stb,shared,2026-04-15,commit in their URL,A098,shared,2026-03-18,True,ban,ban,not mandatory,not mandatory,0,0
+TeamNewPipe/NewPipe,teamnewpipe/newpipe,shared,2026-07-15,commit in their URL,A147,shared,2025-12-15,True,ban,conditional,not mandatory,not mandatory,1,0
+zulip/zulip,zulip/zulip,shared,2026-07-14,commit in their URL,A162,shared,2025-11-04,True,conditional,conditional,not mandatory,not mandatory,1,0
+photoprism/photoprism,photoprism/photoprism,shared,2026-07-12,commit in their URL,A112,shared,2026-03-06,True,ban,conditional,not mandatory,not mandatory,0,0
+microsoft/playwright,microsoft/playwright,shared,2026-07-15,commit in their URL,A096,shared,2026-04-30,True,conditional,conditional,not mandatory,not mandatory,1,0
+prettier/prettier,prettier/prettier,shared,2026-07-15,commit in their URL,A114,shared,2026-06-04,True,conditional,conditional,mandatory,not mandatory,1,0
+qemu/qemu,QEMU,dedicated,2026-04-08,top10k pushedAt,A131,dedicated,2025-06-16,True,ban,ban,not mandatory,not mandatory,0,0
+influxdata/telegraf,influxdata/telegraf,shared,2026-07-15,commit in their URL,A068,shared,2023-11-28,True,ban,ban,not mandatory,not mandatory,0,0
+immich-app/immich,immich-app/immich,shared,2026-07-15,commit in their URL,A066,shared,2026-01-06,True,conditional,ban,not mandatory,not mandatory,1,0

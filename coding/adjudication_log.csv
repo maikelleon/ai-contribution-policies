@@ -1,0 +1,29 @@
+id,disagreement,first_policy_relevant,first_deontic,first_disclosure,second_policy_relevant,second_deontic,second_disclosure,decision_policy_relevant,decision_deontic,decision_disclosure,note
+A046,deontic,1,P0,none,1,P1,none,1,P1,none,Second: Explicit exception for purely translating issues/comments to English allows a narrow form of contributed AI output.
+A047,deontic,1,P0,none,1,P1,none,1,P1,none,Second: The ban expressly exempts pure English translation of issues/comments; this is a narrow contribution exception.
+A089,deontic,1,P1,attestation,1,P2,attestation,1,P2,attestation,Second: Yes/no declaration accommodates AI-generated code with disclosure; no ban or refusal appears in this template.
+A148,deontic,1,P1,none,1,offrepo,none,1,offrepo,none,Second: Checkbox confirms compliance with a linked policy but supplies no stance on AI-generated contributions.
+A007,disclosure,1,P2,none,1,P2,required,1,P2,required,Second: AI interaction excerpts in comments “must be ... disclosed as such”; conditional disclosure still counts.
+A172,deontic,1,P2,none,1,P0,none,1,P0,none,Second: All reviews must be human; AI review feedback is expressly prohibited. Separate Copilot Chat suggestions are not themselves submitted reviews.
+A029,disclosure,1,P2,required,1,P2,attestation,1,P2,attestation,Second: Dedicated PR template section asks contributors to declare how AI tools were used; D4 template-field attestation takes precedence.
+A037,deontic,1,P2,none,1,offrepo,none,1,offrepo,none,Second: Checkbox combines reading the linked policy and non-use without stating a contributor AI stance; bot trial note does not supply that stance.
+A052,deontic,1,P0,none,1,P1,none,1,P1,none,Second: Express exception for translating issues/comments into English is narrower than general permission.
+A066,disclosure,1,P2,none,1,P2,required,1,P2,required,"Second: “Clearly state the use” is a direct disclosure imperative, even though the template is referenced."
+A071,"deontic, disclosure",1,P0,none,1,P1,required,1,P1,required,"Second on both: Translation of contributions is a narrow exception; submitting machine translation requires the original text, which identifies that translation use. No general disclosure duty."
+A078,disclosure,1,P0,none,1,P0,required,1,P0,required,Second: “Any code that was produced this way must be disclosed” is mandatory even though submission is prohibited.
+A098,disclosure,1,P0,none,1,P0,requested,1,P0,required,"Neither: “please confirm ... adhered to this notice or it may be closed” attaches a consequence to confirming compliance with the no-LLM rule; treated as mandatory confirmation, not just reading the policy."
+A101,disclosure,1,P2,none,1,P2,required,1,P2,required,Second: PR description “must” identify the AI used and list human-written versus AI-written code/docs.
+A102,disclosure,1,P2,requested,1,P2,required,1,P2,required,"Second: “We ask that you disclose” is clarified as “This demand applies”; substantial automation is subject to disclosure, with minor edits exempt."
+A215,disclosure,1,P2,required,1,P2,requested,1,P2,requested,Second: Explicitly says disclosure is “appreciated and not required”.
+A131,deontic,1,P0,none,1,P1,none,1,P1,none,Second: Express case-by-case exceptions may be granted upon proof of licensing/copyright clarity; not an unconditional ban.
+A132,disclosure,1,P2,required,1,P2,attestation,1,P2,attestation,Second: Dedicated template section asks for model/tool name and use description; codebook classifies this as attestation.
+A136,disclosure,1,P2,requested,1,P2,attestation,1,P2,attestation,Second: Dedicated disclosure field requests generated portions or the explicit statement “No AI tools used”.
+A143,disclosure,1,P2,requested,1,P2,attestation,1,P2,attestation,Second: Dedicated template field asks for tool/use details or “No AI tools used”; human submission rule is separate.
+A145,disclosure,1,P2,requested,1,P2,attestation,1,P2,attestation,"Second: Dedicated field declares substantial AI-generated portions, otherwise blank; conditional template attestation."
+A146,deontic,1,P1,none,1,P2,none,1,P2,none,"Second: Fully/mostly generated code strongly discouraged; rejection targets slop, questionable copyright and likely new-contributor submissions, while compliant AI-assisted patches may be accepted. No categorical ban on mostly generated code."
+A150,disclosure,1,P2,required,1,P2,requested,1,P2,requested,Second: “We expect you to disclose” expresses an expectation rather than explicit mandatory disclosure; contrasting “must” governs review/testing.
+A152,"deontic, disclosure",1,P2,required,1,P1,attestation,1,P1,attestation,Second on both: Fully AI-generated PRs closed immediately while AI-assisted PRs may merge; mandatory disclosure is recorded through a three-option attestation template.
+A153,disclosure,1,P2,required,1,P2,requested,1,P2,requested,Second: “Contributions should include an Assisted-by tag”; the separate mandatory human DCO rule does not make the AI attribution tag mandatory.
+A155,deontic,1,P2,none,1,offrepo,none,1,offrepo,none,Second: Conditional acknowledgement of compliance with linked AI policy gives no substantive stance and does not distinguish use from non-use.
+A159,disclosure,1,P2,none,1,P2,required,1,P2,required,"Second: When sharing LLM chat context, the text expressly directs contributors to “disclose it as AI-generated” in a quote block; conditional, not universal."
+A162,disclosure,1,P2,none,1,P2,required,1,P2,required,"Second: If quoting an LLM answer, use a quote block “to distinguish LLM output from your own thoughts”; direct instruction to identify quoted AI content, not general disclosure."

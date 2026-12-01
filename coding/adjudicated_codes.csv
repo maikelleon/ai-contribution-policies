@@ -1,0 +1,248 @@
+id,policy_relevant,role,deontic,disclosure,record,accountability,sanction,addressee,autonomous_ban,scope_beyond_code,statement,rationale,notes,clean_core
+A001,1,primary,P0,attestation,template_field,0,0,human,0,0,norm,unstated,checkbox attests no LLM use,1
+A002,1,primary,P2,required,trailer,0,0,agent,0,1,norm,unstated,agent file: Assisted-by trailer for significant AI share; no AI comments,1
+A003,0,none,,,,,,,,,,,technical AGENTS.md; only the ASF license header mentions copyright; registry error,
+A004,1,primary,P2,attestation,template_field;trailer,0,0,human,0,0,norm,unstated,checkbox plus Generated-by line per ASF guidance,1
+A005,0,none,,,,,,,,,,,product documentation (virtual GenAI monitoring); registry error,
+A006,1,primary,P2,required,label,1,1,human,0,0,rule,quality,majority-AI PRs marked [AI generated] in title; vibe-coded PRs dismissed,1
+A007,1,primary,P2,required,none,1,1,human,1,1,rule,burden;quality,org-level policy (astral-sh/.github) inherited by astral-sh repositories,0
+A008,1,primary,P2,none,none,1,0,human,0,0,norm,quality,short policy at introduction: explain all changes,1
+A009,1,primary,P0,none,none,0,0,human,0,0,norm,legal,LLM-generated code not acceptable (copyright),1
+A010,1,primary,P1,none,none,1,1,human,0,1,rule,legal,majority-AI PRs cannot be merged; bad-faith submitters barred,1
+A011,1,restatement,P1,none,none,1,1,human,0,1,rule,legal,duplicate registry row of A010,1
+A012,1,restatement,P1,none,none,0,1,maintainer,0,0,rule,legal,triage guide tells maintainers majority-AI PRs cannot be merged,1
+A013,1,primary,P2,none,none,1,0,human,0,0,strategy,quality,AI-product project; tips and responsible AI-assisted coding guide,1
+A014,1,primary,P1,required,free_text,1,1,human,0,1,rule,legal;quality,copied from MDAnalysis template (CC-BY),1
+A015,1,primary,P2,requested,free_text,1,0,human,0,0,norm,legal;quality,licensed/comprehended/tested; courtesy disclosure,1
+A016,1,secondary,P2,required,template_field,0,0,human,0,0,norm,unstated,PR template: AI allowed if disclosed,
+A017,1,restatement,P2,required,free_text,1,0,agent,0,0,norm,legal,agent file restates CONTRIBUTING conditions,
+A018,1,primary,P2,required,free_text,1,1,human,0,1,rule,quality,org-level policy (cilium/community) inherited by cilium repositories,1
+A019,1,primary,P0,none,none,0,0,human,0,0,norm,legal;values,no LLM content (authorship and provenance),1
+A020,0,none,,,,,,,,,,,feature-triage example about NPC dialogue; not an AI contribution rule; registry date error for CleverRaven,
+A021,1,secondary,P0,none,none,0,0,agent,0,0,norm,legal,Copilot instructed to refuse to write code,
+A022,1,restatement,P0,none,none,0,0,human,0,0,norm,legal;values,moved copy of A019,
+A023,1,primary,P2,requested,free_text;trailer,1,1,human,0,1,rule,legal;quality;burden,org-level governance policy; Assisted-by trailer requested,1
+A024,1,pointer,,,,,,human,,,,,CONTRIBUTING links to the AI policy,
+A025,1,primary,P2,attestation,template_field,1,0,both,0,0,norm,unstated,template asks AI agents to state model and reasoning level,1
+A026,1,primary,P2,none,none,1,1,human,1,0,rule,burden;quality,no autonomous agent submissions; unchecked AI PRs may be closed,
+A027,0,none,,,,,,,,,,,product documentation on durable agents; registry error,
+A028,1,primary,P2,none,none,1,0,human,0,1,norm,burden,template comment: explain in your own voice; AI accepted if digestible,1
+A029,1,primary,P2,attestation,template_field,0,0,human,0,0,norm,unstated,template comment asks to disclose AI tools,0
+A030,1,primary,P2,attestation,template_field,1,0,human,0,0,norm,unstated,checkboxes: no AI or AI disclosed and verified,1
+A031,1,primary,P1,none,none,0,0,human,0,0,norm,unstated,no entirely AI-generated PRs,1
+A032,1,secondary,P2,none,none,1,1,human,1,1,rule,burden;quality,text shared with astral-sh policy (conformity); AI comments hidden; quoted AI text in comments must be marked,
+A033,1,primary,P0,none,none,0,1,human,0,0,rule,unstated,LLM-generated PRs will not be accepted,1
+A034,1,primary,P2,requested,free_text,1,0,human,0,0,norm,quality,helpful to know an AI tool was used,1
+A035,1,primary,P2,requested,template_field,0,0,both,0,0,norm,unstated,agent canary: agents asked to write a rhyme and share the prompt,1
+A036,1,primary,P2,attestation,template_field,1,0,human,0,0,norm,unstated,checkboxes for AI involvement per automated contributions policy,
+A037,1,primary,offrepo,none,template_ack,1,0,human,0,0,norm,unstated,checkbox acknowledges AI guidelines; does not reveal use,0
+A038,0,none,,,,,,,,,,,technical AGENTS.md without contribution directives,
+A039,1,primary,P0,attestation,template_field,0,0,human,0,0,norm,legal,checkbox attests no NLP AI assistance (Gentoo council policy),1
+A040,1,secondary,P2,required,free_text,0,1,agent,0,0,rule,unstated,agent file reminds users that disclosure is mandatory,1
+A041,1,primary,P1,required,free_text,1,1,human,0,0,rule,quality;burden,no fully or predominantly AI-generated PRs; disclose any AI-generated portion,
+A042,1,secondary,P1,attestation,template_field,1,0,both,0,0,norm,unstated,YES/NO AI disclosure field; comment instructs AI agents to remind users of restrictions,
+A043,1,primary,P2,required,free_text,1,1,human,0,1,rule,quality;burden,AI limited to code; users relying on LLMs in interactions banned,1
+A044,1,secondary,P2,required,free_text,1,1,human,0,1,rule,quality;burden,all AI use disclosed; AI PRs only for accepted issues; no AI media,
+A045,1,primary,P2,none,none,0,1,human,0,0,rule,burden,AI-product workflow encouraged; low-effort AI changes closed,1
+A046,1,secondary,P1,none,none,0,0,human,0,1,norm,quality;legal,copies GNOME/loupe ban text (conformity),0
+A047,1,primary,P1,none,none,0,0,human,0,1,norm,quality;legal,ban on LLM and chatbot contributions in all project parts,0
+A048,1,primary,P2,none,none,1,1,human,0,1,rule,quality,responsible use; maintainers may close low-quality AI content,
+A049,1,primary,P2,required,template_field,0,0,human,0,0,norm,unstated,template: AI use must be disclosed with description,1
+A050,0,none,,,,,,,,,,,product documentation (agent skill); registry error,
+A051,0,none,,,,,,,,,,,generated copy of product documentation; registry error,
+A052,1,primary,P1,none,none,0,0,human,0,1,norm,quality;legal,copies GNOME ban text (conformity),0
+A053,1,primary,P2,none,template_ack,1,0,human,0,0,norm,unstated,template item: contributors responsible for fully understanding AI output,1
+A054,0,none,,,,,,,,,,,technical AGENTS.md,
+A055,1,secondary,P2,none,none,1,1,human,1,1,rule,burden,org template text shared with astral-sh and duckdb (conformity),
+A056,1,restatement,P2,none,none,1,0,human,1,0,norm,burden,CONTRIBUTING summary of the AI policy,
+A057,1,primary,P2,none,none,1,1,human,1,1,rule,burden,org-level policy for all Home Assistant repositories,
+A058,1,restatement,P2,none,none,1,1,human,1,1,rule,burden,announcement blog post,
+A059,1,restatement,P2,none,none,1,1,human,1,1,rule,burden,documentation copy of org policy,
+A060,1,primary,P2,required,free_text,1,0,human,0,1,norm,unstated,disclose tool/model in initial issue or PR; review all output,1
+A061,1,secondary,P2,attestation,template_field,1,0,human,0,0,norm,burden,AI checkbox; non-maintainers limited to one AI PR open at a time,
+A062,9,uncoded,,,,,,,,,,,text not retrieved (repository not cloned; excluded unit),
+A063,9,uncoded,,,,,,,,,,,text not retrieved (repository not cloned; excluded unit),
+A064,9,uncoded,,,,,,,,,,,text not retrieved (repository not cloned; excluded unit),
+A065,1,primary,P0,none,none,0,0,human,1,0,norm,quality,generative AI and autonomous agent contributions listed under things not accepted,1
+A066,1,primary,P2,required,none,1,0,human,0,0,strategy,burden,discourages fully LLM-generated PRs; asks for extra self-review,0
+A067,1,primary,P0,attestation,template_field,0,0,human,0,0,norm,legal,checkbox attests no AI-generated code,1
+A068,1,primary,P0,none,none,0,0,human,0,0,norm,legal,cannot accept AI-generated code,1
+A069,1,primary,P2,none,none,1,1,human,0,0,rule,quality,strongly advises against AI; repeated vibe-coded submissions sanctioned,1
+A070,0,none,,,,,,,,,,,AGENTS.md points to CLAUDE.md; no directives,
+A071,1,primary,P1,required,none,0,0,human,0,1,norm,unstated,no code generated in whole or part by AI; no AI-written text in issues or PRs,0
+A072,1,primary,P2,none,none,1,1,human,0,0,rule,quality,AI PRs without human oversight flagged or closed,1
+A073,1,secondary,P2,attestation,template_field,1,1,human,0,0,rule,quality,three-level AI attestation; AI-generated PRs face closure if unexplained,
+A074,1,secondary,P2,none,none,1,1,both,0,0,rule,quality,proxy submissions rejected; instructions for AI reviewers,
+A075,1,primary,P2,requested,free_text,1,0,human,0,0,norm,unstated,org-level guide inherited by Kubernetes repositories; explain how code was generated,1
+A076,1,secondary,P2,none,none,1,0,human,0,0,norm,legal,CLA and copyright obligations unchanged by generative tools,
+A077,0,none,,,,,,,,,,,policy on AI code-review tools used by the project; not a contributor rule,
+A078,1,primary,P0,required,none,0,1,agent,0,0,rule,legal,agent file: PRs with any LLM-generated code rejected,0
+A079,1,primary,P0,none,none,0,0,agent,0,0,norm,legal;quality,agent file: AI must not generate contributed code,1
+A080,1,pointer,,,,,,human,,,,,points to the AI Covenant,
+A081,1,secondary,P2,none,none,1,0,human,0,1,norm,unstated,template statement: contributor remains author; engage reviewers personally not through an agent,1
+A082,1,primary,P2,requested,free_text,1,0,human,1,0,norm,quality;burden,must review LLM output; note tool use in PR; bans agents acting without human approval; no AI on good first issues,1
+A083,1,primary,P0,none,none,0,0,human,0,0,norm,legal,template: no code written by LLM tools (copyright),1
+A084,1,restatement,P0,none,none,0,0,human,0,0,norm,legal,CONTRIBUTING restates the template rule,
+A085,1,secondary,P0,none,none,0,0,agent,0,0,norm,unstated,agent file: all LLM contributions forbidden,
+A086,1,primary,P0,attestation,template_field,0,0,human,0,1,norm,legal,checkbox: no generative AI output in change or description,1
+A087,1,primary,P2,none,none,0,0,human,0,1,strategy,quality,advises against posting LLM output as comments; no rule on code,1
+A088,1,secondary,P2,none,none,0,0,maintainer,0,0,norm,unstated,triage guide: ask non-compliant PR authors to clarify AI use,
+A089,1,primary,P2,attestation,template_field,0,0,human,0,0,norm,unstated,template asks to update the LLM/AI disclosure,0
+A090,1,secondary,P1,required,free_text,1,1,human,0,1,rule,legal;quality,source of the MDAnalysis template later copied by MolecularNodes,
+A091,1,pointer,,,,,,human,,,,,points to the AI policy,
+A092,1,primary,P2,required,free_text,1,0,human,0,0,norm,unstated,AI accepted; disclose usage with a simple note,1
+A093,1,secondary,P2,attestation,template_field,0,0,human,0,0,norm,unstated,checkboxes: uses or does not use generative AI,
+A094,1,primary,P0,none,none,0,1,human,0,0,rule,unstated,AI-generated PRs summarily closed,1
+A095,1,primary,P2,attestation,template_field,1,1,human,0,0,rule,unstated,template section on generative AI must be completed or the PR may be closed,1
+A096,1,primary,P2,none,none,1,1,human,0,0,rule,quality,low-quality or unsupervised agentic PRs closed without explanation,1
+A097,1,primary,P0,none,none,0,0,human,0,0,norm,unstated,generative AI contributions not welcome,1
+A098,1,primary,P0,required,none,0,0,human,0,0,norm,unstated,no LLM code,0
+A099,1,primary,P2,required,free_text,1,1,human,1,1,rule,legal;quality;burden,must disclose tools and use; AI slop rejected,1
+A100,1,secondary,P2,requested,template_field,0,0,human,0,0,norm,unstated,template asks to disclose AI use,
+A101,1,primary,P2,required,none,1,0,human,0,1,norm,quality,AI highly discouraged; descriptions and comments must be the contributor's own,0
+A102,1,primary,P2,required,free_text,1,0,human,0,0,norm,legal;quality,asks disclosure of substantial tool-authored parts,0
+A103,1,restatement,P2,requested,free_text,1,0,human,0,0,norm,legal;quality,dedicated AI.md restating CONTRIBUTING,1
+A104,1,primary,P2,none,none,1,1,human,0,1,rule,legal;quality,org-level policy (Linux Foundation guidance); maintainers may close or hide,
+A105,1,primary,P2,none,template_ack,1,1,human,0,0,rule,quality,checkbox attests human review and testing; unreviewed AI PRs closed,1
+A106,1,primary,P2,required,free_text,1,1,human,0,0,rule,legal;quality,org-level policy with approved-tool list,1
+A107,1,pointer,,,,,,human,,,,,points to the org AI policy,
+A108,1,primary,offrepo,none,template_ack,0,0,human,0,0,norm,legal,checkbox confirms compliance with the off-repository OpenJDK interim AI policy,1
+A109,1,primary,P2,required,trailer,1,0,human,0,0,norm,unstated,Assisted-by agent:model trailer required,1
+A110,1,primary,P1,none,none,0,1,human,0,1,rule,burden,no LLM-generated issues or PRs; proofreading allowed,1
+A111,1,primary,P2,required,free_text,1,0,human,0,0,norm,unstated,must disclose automated tool use and review the result,1
+A112,1,primary,P1,none,none,0,0,human,0,0,norm,unstated,no fully AI-generated PRs,1
+A113,1,primary,P2,required,free_text,1,1,human,0,1,rule,quality;burden,copies ghostty AI_POLICY (conformity),1
+A114,1,primary,P2,attestation,template_field,1,0,human,0,0,norm,unstated,checkboxes: no AI or AI output reviewed,1
+A115,1,primary,P1,none,none,0,0,both,0,0,norm,unstated,agent file: no fully AI-generated PRs; assistive use only,1
+A116,1,secondary,P2,prohibited_attribution,none,1,1,human,1,0,rule,legal,copies attrs policy (conformity): no LLM co-author tags; no unsupervised agents,1
+A117,1,pointer,,,,,,human,,,,,points to the AI policy,
+A118,1,primary,P2,attestation,template_field,1,0,human,0,0,norm,unstated,checkboxes: AI content present; tested; responsibility taken,1
+A119,1,secondary,P2,none,none,1,1,human,0,1,rule,quality,own words in descriptions and comments; unreviewable PRs closed,1
+A120,1,pointer,,,,,,human,,,,,points to the AI policy,
+A121,1,primary,P2,prohibited_attribution,none,1,1,human,1,0,rule,legal,copies attrs policy (conformity),1
+A122,1,secondary,P2,attestation,template_field;trailer,0,0,human,0,0,norm,unstated,checkbox plus Assisted-by line in the PR body,
+A123,1,secondary,P2,attestation,template_field,1,1,human,1,0,rule,burden,must disclose; purely agentic PRs not accepted,1
+A124,1,primary,P2,required,free_text,1,1,human,1,0,rule,burden,disclosure mandatory; agentic PRs refused; sanctions for non-disclosure,1
+A125,1,primary,P2,prohibited_attribution,none,1,1,human,1,0,rule,legal,source text: remove LLM co-author tags; bot-like accounts banned,1
+A126,1,pointer,,,,,,human,,,,,CONTRIBUTING without AI rule text at introduction,
+A127,1,secondary,P2,none,template_ack,0,0,human,0,0,norm,unstated,checkbox acknowledges the AI policy,
+A128,1,primary,P2,requested,free_text,1,0,human,0,0,norm,quality,CPython developer guide (governs python/cpython); disclosure appreciated,
+A129,1,primary,P2,none,none,0,0,human,0,1,norm,unstated,no AI-generated solution explanations in feature requests,1
+A130,1,secondary,P2,required,free_text,1,1,human,1,1,rule,quality,AI content disclosed; no fully autonomous agents; PRs may be closed,
+A131,1,primary,P1,none,none,0,0,human,0,0,norm,legal,AI-generated code declined under the DCO; intake by mailing list,0
+A132,1,secondary,P2,attestation,template_field,0,0,human,0,0,norm,unstated,template section for AI tools usage disclosure,0
+A133,1,primary,P2,required,template_field,1,0,human,0,0,norm,legal,mandatory AI disclosure section in every PR,1
+A134,1,primary,P2,none,none,1,0,human,0,0,norm,quality,not against AI; contributor responsible for output,1
+A135,1,primary,P2,none,none,1,0,both,1,0,norm,burden,note for AI tools and their users; no AI-generated PRs unless conditions met,1
+A136,1,secondary,P2,attestation,template_field,0,0,human,0,0,norm,unstated,template asks to disclose AI use,0
+A137,1,primary,P2,required,free_text,1,1,human,1,1,rule,legal;quality;burden,source of the scipy/numpy/sphinx text (conformity),1
+A138,1,pointer,,,,,,human,,,,,points to the AI policy and required declaration,
+A139,1,primary,P1,required,free_text,1,1,human,0,1,rule,quality;burden,ghostty-family text (conformity); AI never main author,1
+A140,1,pointer,,,,,,human,,,,,no AI rule text in CONTRIBUTING at introduction,
+A141,1,primary,P0,none,none,0,0,human,0,1,norm,burden;quality,Servo book: no LLM-generated content,
+A142,1,primary,P2,required,free_text,1,0,human,0,0,norm,quality,must indicate AI tool use and extent,1
+A143,1,secondary,P2,attestation,template_field,0,0,human,0,0,norm,unstated,template asks to disclose AI use,0
+A144,1,primary,P2,required,free_text,1,1,human,1,1,rule,legal;quality;burden,scipy-family text (conformity),1
+A145,1,secondary,P2,attestation,template_field,0,0,human,0,0,norm,unstated,template asks which lines are AI-generated,0
+A146,1,primary,P2,none,none,1,1,human,0,1,rule,legal;quality,AI slop and copyright-questionable PRs rejected,0
+A147,1,primary,P1,none,none,1,0,human,0,0,norm,quality,AI for features or large changes generally prohibited; small fixes may be acceptable,1
+A148,1,secondary,offrepo,none,template_ack,0,0,human,0,0,norm,unstated,checkbox: changes follow the AI policy,0
+A149,1,secondary,P2,attestation,template_field,0,0,human,0,0,norm,unstated,checkboxes on extent of AI use,1
+A150,1,primary,P2,requested,free_text,1,0,human,0,0,norm,unstated,expects disclosure; understand and test output,0
+A151,1,primary,closed_intake,none,none,0,1,human,0,0,rule,unstated,external PRs closed automatically (intake closure; no AI wording),1
+A152,1,primary,P1,attestation,free_text,1,1,human,1,0,rule,quality,org governance policy; agentic contributions not accepted,0
+A153,1,primary,P2,requested,trailer,1,0,both,0,0,norm,legal,Assisted-by AGENT:MODEL trailer; AI agents must not add Signed-off-by; mailing-list intake,0
+A154,1,primary,P2,required,trailer,1,0,agent,0,0,norm,unstated,agent file states the Assisted-by trailer rule,1
+A155,1,secondary,offrepo,none,template_ack,0,0,human,0,0,norm,unstated,checkbox: followed the AI contribution policy if AI used,0
+A156,0,none,,,,,,,,,,,technical AGENTS.md (task workflow),
+A157,0,none,,,,,,,,,,,technical AGENTS.md,
+A158,1,primary,P2,required,template_field,1,0,human,0,0,norm,unstated,must disclose tooling and extent (WordPress AI guidelines); SVN intake,1
+A159,1,primary,P2,required,none,1,1,human,1,1,rule,quality,human in the loop; autonomous agents refused,0
+A160,1,primary,P1,none,none,0,1,human,0,1,rule,burden,source text later copied by OpenTTD (conformity),1
+A161,1,secondary,P1,none,template_ack,0,0,human,0,0,norm,unstated,checkbox: complies with the no-AI policy,
+A162,1,primary,P2,required,none,1,1,human,0,1,rule,burden;quality,understand before submitting; non-compliant PRs closed without review,0
+A163,1,secondary,P2,none,template_ack,0,0,human,0,0,norm,unstated,checkbox: followed the AI use policy,
+A164,1,restatement,P2,required,trailer,0,0,agent,0,1,norm,unstated,census copy of A002,1
+A165,0,none,,,,,,,,,,,technical agent instructions,
+A166,0,none,,,,,,,,,,,technical agent file (skills),
+A167,1,secondary,P2,required,trailer,0,0,agent,0,0,norm,unstated,agent file at HEAD: Gen-AI disclosure required; never list an agent as co-author,
+A168,0,none,,,,,,,,,,,technical agent file,
+A169,0,none,,,,,,,,,,,repository content (collected prompts) and not instructions to contributors,
+A170,1,secondary,P1,prohibited_attribution,none,0,0,agent,0,0,norm,unstated,agents must not draft the human's disclosure or add trailers or footers,
+A171,1,secondary,P2,required,free_text,1,0,agent,0,1,norm,legal,HEAD version adds: agents self-identify when replying to PRs even if told not to,
+A172,1,secondary,P0,none,none,0,0,agent,0,1,norm,unstated,"coded at the adoption-day version (2026-02-23): automated AI code review not permitted (a rule on reviews, hence scope beyond code)",0
+A173,1,secondary,P2,none,none,0,0,agent,1,0,norm,unstated,agents told the policy prohibits them from opening PRs,
+A174,0,none,,,,,,,,,,,product documentation,
+A175,1,primary,P2,required,free_text,0,0,agent,0,1,norm,unstated,agent file: every AI-assisted PR issue or comment names the tool; repo outside registry (new adopter),1
+A176,0,none,,,,,,,,,,,technical agent file,
+A177,0,none,,,,,,,,,,,technical agent file,
+A178,1,primary,P2,required,free_text,0,0,agent,0,0,norm,unstated,agent file: disclose AI assistance,
+A179,0,none,,,,,,,,,,,technical agent file,
+A180,0,none,,,,,,,,,,,technical agent file,
+A181,1,primary,P2,required,trailer,0,0,agent,0,0,norm,unstated,agents must add Assisted-by footer; agent canary in PR subject,1
+A182,0,none,,,,,,,,,,,technical agent notes,
+A183,1,secondary,P2,required,trailer,1,0,agent,1,0,norm,unstated,HEAD: disclose meaningful AI use; Assisted-by not Co-authored-by; autonomous agents refused,
+A184,0,none,,,,,,,,,,,product integration documentation,
+A185,1,primary,P2,required,free_text,0,0,agent,0,1,norm,unstated,coded at the adoption-day version (2026-02-14): 'Always start issue and pull request comments with an authorship attribution'; trailer rules came later,1
+A186,0,none,,,,,,,,,,,technical agent file,
+A187,0,none,,,,,,,,,,,technical agent file,
+A188,0,none,,,,,,,,,,,technical agent file,
+A189,0,none,,,,,,,,,,,product agent file,
+A190,0,none,,,,,,,,,,,product agent file,
+A191,1,primary,P2,prohibited_attribution,none,0,0,agent,0,0,norm,unstated,agent file: never add AI attribution trailers,
+A192,1,secondary,P0,none,none,1,0,agent,0,0,norm,quality,agent file: no PRs of LLM-generated code,
+A193,0,none,,,,,,,,,,,technical agent guide,
+A194,0,none,,,,,,,,,,,technical agent file,
+A195,0,none,,,,,,,,,,,technical agent file,
+A196,1,secondary,P2,none,none,1,0,agent,0,0,norm,quality,Copilot reviewer told disclosure belongs to the author; no unreviewed AI output,1
+A197,1,secondary,P2,required,free_text,0,0,agent,0,1,norm,unstated,agent posts end with a posted-on-behalf signature naming agent and model,
+A198,0,none,,,,,,,,,,,added after panel end; no directives at introduction,
+A199,1,primary,P2,none,none,0,0,agent,1,1,norm,unstated,coded at the adoption-day version (2026-06-26): 'Never create an issue or pull request in the LizardByte GitHub organization'; the attribution rule came on 2026-09-29,1
+A200,0,none,,,,,,,,,,,product agent file,
+A201,0,none,,,,,,,,,,,technical agent file,
+A202,0,none,,,,,,,,,,,technical agent file,
+A203,0,none,,,,,,,,,,,technical agent guide,
+A204,0,none,,,,,,,,,,,technical agent guide,
+A205,1,primary,P2,prohibited_attribution,none,0,0,agent,0,0,norm,unstated,no agent attribution footers; overrides agent defaults,
+A206,1,primary,P2,none,none,1,0,both,0,0,norm,unstated,AI allowed; contributors accountable,1
+A207,0,none,,,,,,,,,,,pointer to copilot instructions,
+A208,0,none,,,,,,,,,,,technical triage instructions,
+A209,0,none,,,,,,,,,,,no directives,
+A210,1,primary,P2,required,free_text,0,0,agent,1,0,norm,unstated,agents never act on GitHub for the user; user must disclose agent harness model reasoning level,
+A211,0,none,,,,,,,,,,,technical agent guide,
+A212,1,primary,P2,prohibited_attribution,none,0,0,agent,0,0,norm,unstated,no AI-authorship trailers such as Co-Authored-By Copilot,
+A213,1,restatement,P1,none,none,0,0,both,0,0,norm,unstated,census copy of A115,1
+A214,1,primary,P2,required,trailer,0,0,agent,1,0,norm,unstated,agents add a tool co-author trailer; never impersonate the user; no PRs unless asked,
+A215,1,primary,P2,requested,free_text,0,0,agent,0,0,norm,unstated,section on disclosing agent use,0
+A216,0,none,,,,,,,,,,,technical engineering rules,
+A217,1,primary,P2,none,none,0,0,agent,0,1,norm,quality,no unverified AI-generated security reports,1
+A218,0,none,,,,,,,,,,,product prompt,
+A219,0,none,,,,,,,,,,,maintainer automation instructions,
+A220,0,none,,,,,,,,,,,maintainer automation instructions (PR body has AI assistance and human review sections),
+A221,0,none,,,,,,,,,,,product and maintainer instructions,
+A222,0,none,,,,,,,,,,,maintainer automation instructions,
+A223,1,primary,P2,required,free_text,0,0,agent,0,0,norm,unstated,agents must include a fixed AI-assistance sentence in every PR description,
+A224,1,primary,P2,none,none,0,0,agent,0,1,norm,burden,AI-found bulk issues routed to a separate repository,1
+A225,1,secondary,P1,required,template_field,0,1,agent,0,1,rule,unstated,agents must complete the AI Generation Disclosure template section,
+A226,1,primary,P2,prohibited_attribution,none,0,0,agent,0,0,norm,unstated,no AI attribution anywhere (internal contributors only),
+A227,1,restatement,P2,required,free_text,0,0,both,0,0,norm,unstated,HEAD version moves the declaration to the PR description,1
+A228,0,none,,,,,,,,,,,product agent file,
+A229,1,primary,P2,prohibited_attribution,check,0,1,agent,0,0,rule,unstated,CI rejects commits with Anthropic co-author trailers or Claude Code lines,1
+A230,1,primary,P2,required,identity,0,0,agent,0,0,norm,unstated,all agent commits use a dedicated bot identity (taliesin-ai),1
+A231,0,none,,,,,,,,,,,no directives,
+A232,0,none,,,,,,,,,,,no directives,
+A233,1,primary,P2,prohibited_attribution,none,0,0,agent,0,0,norm,unstated,no tool-named branch prefixes such as claude/ or ai/,1
+A234,1,primary,P2,none,none,1,0,agent,0,1,norm,quality,agent file restates no unreviewed AI PRs and no AI-generated messages,
+R01,1,primary,P2,required,free_text,1,0,human,0,1,norm,quality;burden,AI-found problems in security reports and issues: 'you must make sure to reveal this fact in your report'; pull requests: no disclosure; translation: 'may want to consider mentioning',1
+R02,1,primary,P2,required,free_text,0,0,human,0,1,norm,quality;burden;values,'this must be disclosed in the pull request'; AI-generated PR responses disclosed as well,1
+R03,1,primary,P2,none,none,1,1,human,0,0,rule,legal;quality;burden,'permitted to use artificial intelligence tools ... provided that they have the right to license'; 'Contributions found to violate this policy will be removed',1
+R04,1,primary,P2,requested,free_text,1,1,human,0,1,rule,quality;burden,'You should be clear about this in pull requests and reviews'; maintainers 'may hide or close',1
+R05,1,primary,P2,none,none,1,1,human,0,0,rule,quality,'Only submit code you fully understand and have tested'; 'Low-quality AI content will be closed immediately',1
+R06,1,primary,P2,none,none,1,1,human,0,0,rule,quality;burden,'contributors may use whatever tools they like'; understand the code; 'we will mark LLM-generated slop as spam',1
+R07,1,primary,P2,none,none,1,1,human,0,1,rule,quality;burden,acceptable uses listed; 'Maintainers may close issues and PRs ... fully generated by AI'; repeat offenders may be blocked,1
+R08,1,secondary,P2,none,none,1,0,human,0,0,norm,quality;burden,follows the Python devguide on generative AI; 'The resulting contribution is the responsibility of the contributor',1
+R09,1,primary,P2,none,none,0,1,human,1,1,rule,unstated,'refrain from submitting issues or pull requests generated by fully-automated tools'; close and block accounts,1
+R10,1,primary,P0,none,none,0,0,human,0,1,norm,burden;quality;legal;values,"'Contributions must not include content generated by large language models'; covers code, documentation, pull requests, issues, comments",1
+R11,1,primary,P2,requested,free_text,1,1,human,0,1,rule,burden;legal;values,human in the loop; 'we encourage you to disclose its use'; 'Contributions found to violate this policy will be removed',1
+R12,1,primary,P2,requested,free_text,0,0,human,0,1,strategy,unstated,GitHub comments only: 'we would highly appreciate it if you disclosed the relevant paragraphs',1
+R13,1,primary,P2,required,free_text,0,0,human,0,0,norm,unstated,'Generally: Include an AI disclosure',1

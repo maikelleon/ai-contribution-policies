@@ -1,0 +1,253 @@
+caddyserver/caddy	treated	2023-04-10	early
+influxdata/telegraf	treated	2023-11-28	early
+gentoo/gentoo	treated	2024-05-01	early
+matplotlib/matplotlib	treated	2024-06-03	early
+CleverRaven/Cataclysm-DDA	treated	2024-11-12	
+GNOME/loupe	treated	2025-02-26	
+GNOME/libadwaita	treated	2025-03-03	
+lobsters/lobsters	treated	2025-03-13	
+kubernetes/community	treated	2025-05-08	
+ocaml/ocaml	treated	2025-05-24	
+Inochi2D/inochi2d	treated	2025-05-26	
+duckdb/duckdb	treated	2025-06-11	
+qemu/qemu	treated	2025-06-16	
+django/django	treated	2025-06-25	
+scikit-learn/scikit-learn	treated	2025-08-08	
+home-assistant/core	treated	2025-09-15	
+yt-dlp/yt-dlp	treated	2025-09-21	
+open-telemetry/community	treated	2025-09-24	
+block/goose	treated	2025-09-26	
+bevyengine/bevy-website	treated	2025-10-14	
+OpenTTD/OpenTTD	treated	2025-10-23	
+bcpierce00/unison	treated	2025-11-04	
+zulip/zulip	treated	2025-11-04	
+processing/processing4	treated	2025-11-10	
+envoyproxy/envoy	treated	2025-12-01	
+aristocratos/btop	treated	2025-12-04	
+TeamNewPipe/NewPipe	treated	2025-12-15	
+ggml-org/llama.cpp	treated	2025-12-21	
+torvalds/linux	treated	2025-12-23	
+kornia/kornia	treated	2025-12-30	
+MDAnalysis/mdanalysis	treated	2026-01-01	
+immich-app/immich	treated	2026-01-06	
+sympy/sympy	treated	2026-01-14	
+Homebrew/brew	treated	2026-01-16	
+llvm/llvm-project	treated	2026-01-16	
+deskflow/deskflow	treated	2026-01-18	
+meilisearch/meilisearch	treated	2026-01-19	
+pola-rs/polars	treated	2026-01-26	
+moongardenmods/allium	treated	2026-01-28	
+pytorch/pytorch	treated	2026-01-28	
+tldraw/tldraw	treated	2026-01-28	
+linkml/linkml	treated	2026-01-29	
+mgba-emu/mgba	treated	2026-01-29	
+etcd-io/etcd	treated	2026-01-30	
+cloudnative-pg/governance	treated	2026-02-03	
+WordPress/wordpress-develop	treated	2026-02-07	
+astropy/astropy-project	treated	2026-02-09	
+teamtype/teamtype	treated	2026-02-18	
+micropython/micropython	treated	2026-02-19	
+scipy/scipy	treated	2026-02-19	
+go-gitea/gitea	treated	2026-02-21	
+pytest-dev/pytest	treated	2026-02-21	
+python-attrs/attrs	treated	2026-02-21	
+ReactiveX/RxJava	treated	2026-02-23	
+conda/conda	treated	2026-02-24	
+nvim-tree/nvim-tree.lua	treated	2026-02-24	
+BradyAJohnston/MolecularNodes	treated	2026-03-02	
+numpy/numpy	treated	2026-03-04	
+flutter/flutter	treated	2026-03-06	
+photoprism/photoprism	treated	2026-03-06	
+hbons/Bobby	treated	2026-03-08	
+searxng/searxng	treated	2026-03-12	
+astral-sh/.github	treated	2026-03-13	
+pypa/pip	treated	2026-03-15	
+nothings/stb	treated	2026-03-18	
+firefly-iii/firefly-iii	treated	2026-03-20	
+dune3d/dune3d	treated	2026-03-21	
+pydata/xarray	treated	2026-04-02	
+idris-lang/Idris2	treated	2026-04-04	
+openjdk/jdk	treated	2026-04-09	
+libsdl-org/SDL	treated	2026-04-10	
+sharkdp/fd	treated	2026-04-14	
+love2d/love	treated	2026-04-16	
+jhy/jsoup	treated	2026-04-17	
+godotengine/godot	treated	2026-04-22	
+qutip/qutip	treated	2026-04-27	
+cilium/community	treated	2026-04-30	
+microsoft/playwright	treated	2026-04-30	
+openedx/.github	treated	2026-05-01	
+libsdl-org/SDL_net	treated	2026-05-10	
+open-webui/open-webui	treated	2026-05-12	
+python/devguide	treated	2026-05-20	
+alacritty/alacritty	treated	2026-05-23	
+curl/curl	treated	2026-05-28	
+psf/requests	treated	2026-05-31	
+prettier/prettier	treated	2026-06-04	
+sphinx-doc/sphinx	treated	2026-06-08	
+openssl/openssl	treated	2026-06-18	
+torchgeo/governance	treated	2026-06-19	
+x64dbg/x64dbg	treated	2026-06-26	
+typescript-eslint/typescript-eslint	treated	2026-07-01	
+home-assistant/developers.home-assistant	treated	2026-07-20	
+community-scripts/ProxmoxVE	treated	2026-07-30	
+DataJourneyHQ/DataJourney	treated		
+JohnEarnest/Decker	treated		
+NetBSD/src	treated		
+Relintai/pandemonium_engine	treated		
+bevyengine/bevy	treated		
+cybertec-postgresql/pgwatch	treated		
+endless-sky/endless-sky	treated		
+ghostty-org/ghostty	treated		
+jpakkane/capypdf	treated		
+jqwik-team/jqwik	treated		
+kubernetes/kubernetes	treated		
+pandas-dev/pandas	treated		
+pkgconf/pkgconf	treated		
+python/cpython	treated		
+pyvista/pyvista	treated		
+qgis/QGIS-Enhancement-Proposals	treated		
+schismtracker/schismtracker	treated		
+servo/book	treated		
+servo/servo	treated		
+squidowl/halloy	treated		
+stac-utils/stac-utils.github.io	treated		
+team-crystalline/Lighthouse	treated		
+uaanchorage/GSoC	treated		
+apache/airflow	treated_umbrella_excluded	2025-05-20	
+apache/couchdb	treated_umbrella_excluded		
+apache/pouchdb	treated_umbrella_excluded		
+ziglang/zig	treated_no_post_data		
+github/spec-kit	excluded_ai_adjacent	2025-09-20	
+wailsapp/wails	excluded_ai_adjacent	2025-12-10	
+FreshRSS/FreshRSS	excluded_ai_adjacent	2026-02-01	
+webpack/webpack	excluded_ai_adjacent	2026-03-14	
+alibaba/nacos	excluded_ai_adjacent	2026-04-02	
+jdx/mise	excluded_ai_adjacent	2026-04-14	
+traefik/traefik	excluded_ai_adjacent	2026-05-20	
+Graphify-Labs/graphify	excluded_ai_adjacent	2026-06-23	
+conductor-oss/conductor	control_clean	2026-03-16	
+233boy/v2ray	control_clean		
+CocoaPods/CocoaPods	control_clean		
+DietrichGebert/ponytail	control_clean		
+Donchitos/Claude-Code-Game-Studios	control_clean		
+Freika/dawarich	control_clean		
+FuelLabs/fuel-core	control_clean		
+GyulyVGC/sniffnet	control_clean		
+Intervention/image	control_clean		
+LadybirdBrowser/ladybird	control_clean		
+Leaflet/Leaflet	control_clean		
+LizardByte/Sunshine	control_clean		
+MHSanaei/3x-ui	control_clean		
+OpenBB-finance/OpenBB	control_clean		
+PHPMailer/PHPMailer	control_clean		
+StreisandEffect/streisand	control_clean		
+TheAlgorithms/C	control_clean		
+YOURLS/YOURLS	control_clean		
+algorithm-visualizer/algorithm-visualizer	control_clean		
+alibaba/arthas	control_clean		
+alibaba/druid	control_clean		
+alibaba/fastjson	control_clean		
+alibaba/spring-cloud-alibaba	control_clean		
+allinurl/goaccess	control_clean		
+antiwork/gumroad	control_clean		
+appwrite/appwrite	control_clean		
+aquasecurity/trivy	control_clean		
+asgeirtj/system_prompts_leaks	control_clean		
+barry-ran/QtScrcpy	control_clean		
+bazelbuild/bazel	control_clean		
+bcit-ci/CodeIgniter	control_clean		
+beego/beego	control_clean		
+bkaradzic/bgfx	control_clean		
+bregman-arie/devops-exercises	control_clean		
+byoungd/up	control_clean		
+charmbracelet/bubbletea	control_clean		
+chroma-core/chroma	control_clean		
+coder/code-server	control_clean		
+dandavison/delta	control_clean		
+dani-garcia/vaultwarden	control_clean		
+dataease/dataease	control_clean		
+digininja/DVWA	control_clean		
+docker-archive-public/docker.labs	control_clean		
+dylanaraps/pure-bash-bible	control_clean		
+easychen/howto-make-more-money	control_clean		
+ehang-io/nps	control_clean		
+emscripten-core/emscripten	control_clean		
+excalidraw/excalidraw	control_clean		
+expo/expo	control_clean		
+faker-ruby/faker	control_clean		
+flyerhzm/bullet	control_clean		
+forem/forem	control_clean		
+gabime/spdlog	control_clean		
+geekxh/hello-algorithm	control_clean		
+gentilkiwi/mimikatz	control_clean		
+github-linguist/linguist	control_clean		
+google-ai-edge/mediapipe	control_clean		
+google/comprehensive-rust	control_clean		
+grokability/snipe-it	control_clean		
+hakimel/reveal.js	control_clean		
+harry0703/MoneyPrinterTurbo	control_clean		
+hashicorp/vagrant	control_clean		
+headroomlabs-ai/headroom	control_clean		
+heartcombo/simple_form	control_clean		
+jesseduffield/lazydocker	control_clean		
+jnMetaCode/agency-agents-zh	control_clean		
+jqlang/jq	control_clean		
+juliangarnier/anime	control_clean		
+kestra-io/kestra	control_clean		
+labmlai/annotated_deep_learning_paper_implementations	control_clean		
+lxgw/LxgwWenKai	control_clean		
+mem0ai/mem0	control_clean		
+mermaid-js/mermaid	control_clean		
+microsoft/WSL	control_clean		
+microsoft/winget-cli	control_clean		
+moment/moment	control_clean		
+mozilla/pdf.js	control_clean		
+mui/material-ui	control_clean		
+myspaghetti/macos-virtualbox	control_clean		
+nelvko/clash-for-linux-install	control_clean		
+nestjs/nest	control_clean		
+nginx/nginx	control_clean		
+parcel-bundler/parcel	control_clean		
+php/php-src	control_clean		
+puppetlabs/puppet	control_clean		
+quickemu-project/quickemu	control_clean		
+radareorg/radare2	control_clean		
+ramsey/uuid	control_clean		
+remix-run/react-router	control_clean		
+restic/restic	control_clean		
+rupa/z	control_clean		
+rustfs/rustfs	control_clean		
+sandboxie-plus/Sandboxie	control_clean		
+sansan0/TrendRadar	control_clean		
+santifer/career-ops	control_clean		
+schollz/croc	control_clean		
+shareAI-lab/learn-claude-code	control_clean		
+sickcodes/Docker-OSX	control_clean		
+simdjson/simdjson	control_clean		
+sinatra/sinatra	control_clean		
+spatie/laravel-permission	control_clean		
+swc-project/swc	control_clean		
+swisskyrepo/PayloadsAllTheThings	control_clean		
+taosdata/TDengine	control_clean		
+termux/termux-app	control_clean		
+thoughtbot/paperclip	control_clean		
+tinyhumansai/openhuman	control_clean		
+tj/n	control_clean		
+tteck/Proxmox	control_clean		
+twentyhq/twenty	control_clean		
+tymondesigns/jwt-auth	control_clean		
+v2ray/v2ray-core	control_clean		
+valkey-io/valkey	control_clean		
+varvet/pundit	control_clean		
+vercel-labs/agent-browser	control_clean		
+videolan/vlc	control_clean		
+vitejs/vite	control_clean		
+woltapp/blurhash	control_clean		
+xkcoding/spring-boot-demo	control_clean		
+xtekky/gpt4free	control_clean		
+z-song/laravel-admin	control_clean		
+apache/skywalking	control_org_excluded	2026-03-25	
+apache/echarts	control_org_excluded		
+apache/superset	control_org_excluded		
+Homebrew/homebrew-core	control_org_excluded	2026-02-02	

@@ -1,0 +1,131 @@
+repo,target,kind,number,created,first_date,title,relevant,note
+BradyAJohnston/MolecularNodes,BradyAJohnston/MolecularNodes,issue,1106,2026-02-10,2026-03-02,Need for an AI_POLICY.md,1,
+BradyAJohnston/MolecularNodes,BradyAJohnston/MolecularNodes,pull-request,1111,2026-03-01,2026-03-02,Add AI Policy,1,
+Homebrew/brew,Homebrew/brew,pull-request,20759,2025-09-24,2026-01-16,AGENTS.md: rename from .github/copilot-instructions.md.,0,agent instructions only
+OpenTTD/OpenTTD,OpenTTD/OpenTTD,pull-request,11664,2023-12-31,2025-10-23,Fix: Missing invalidations on gui.ai_developer_tools change,0,game AI in the software
+OpenTTD/OpenTTD,OpenTTD/OpenTTD,pull-request,14537,2025-08-26,2025-10-23,Doc: Define policy on AI usage in OpenTTD development,1,
+ReactiveX/RxJava,ReactiveX/RxJava,pull-request,7960,2026-02-20,2026-02-23,Update CONTRIBUTING.md regarding AI contributions.,1,
+alacritty/alacritty,alacritty/alacritty,pull-request,8878,2026-03-20,2026-05-23,Add no-LLM contribution policy,1,
+alibaba/nacos,alibaba/nacos,issue,14829,2026-04-01,2026-04-02,[Feature] Add AGENTS.md for AI coding agent guidance,0,agent instructions only (the introducing pull request is layer b)
+alibaba/nacos,alibaba/nacos,pull-request,14830,2026-04-01,2026-04-02,[ISSUE #14829] Add AGENTS.md for AI coding agent guidance,0,"agent instructions only (introducing pull request, layer b)"
+apache/airflow,apache/airflow,pull-request,37721,2024-02-26,2025-05-20,Add VertexAI Language Model and Multimodal Model Operators for Google Cloud Generative AI use,0,bug report or AI feature of the software
+apache/airflow,apache/airflow,pull-request,39174,2024-04-22,2025-05-20,Add templated fields for Google Cloud Generative AI Operators,0,bug report or AI feature of the software
+apache/airflow,apache/airflow,pull-request,40484,2024-06-28,2025-05-20,Update Google Cloud Generative Model Hooks/Operators to bring parity with Vertex AI API,0,no rule raised
+apache/airflow,apache/airflow,pull-request,41908,2024-08-30,2025-05-20,Add CountTokensOperator for Google Generative AI CountTokensAPI,0,bug report or AI feature of the software
+astral-sh/ruff,astral-sh/ruff,pull-request,23791,2026-03-07,2026-03-13,CLAUDE.md -> AGENTS.md,0,agent instructions only
+astropy/astropy-project,astropy/astropy-project,issue,509,2025-11-17,2026-02-09,Policy against AI-generated pull requests,1,
+bevyengine/bevy,bevyengine/bevy-website,pull-request,2204,2025-08-12,2025-10-14,Add the Bevy Org's AI Policy,1,
+cilium/cilium,cilium/community,issue,238,2025-05-13,2026-04-30,Use of AI in Contributions,1,
+cloudnative-pg/cloudnative-pg,cloudnative-pg/governance,issue,45,2026-01-23,2026-02-03,Proposal: Adoption of Official AI Contribution & Copyright Policy,1,
+cloudnative-pg/cloudnative-pg,cloudnative-pg/governance,pull-request,46,2026-01-23,2026-02-03,docs: adopt AI contribution and copyright policy,1,
+conda/conda,conda/conda,issue,14834,2025-05-13,2026-02-24,Add a paragraph explaining acceptable use of AI for contributions,1,
+conda/conda,conda/conda,issue,15383,2025-11-05,2026-02-24,Add `AGENTS.md` file to repository,0,agent instructions only
+conda/conda,conda/conda,pull-request,15730,2026-02-23,2026-02-24,Add Gen AI and Contribution Schemes policies,1,
+curl/curl,curl/curl,pull-request,17341,2025-05-13,2026-05-28,Update AI.md to improve language around AI-generated inaccuracies,1,updates an existing AI.md: earlier artifact to check at the refresh
+cybertec-postgresql/pgwatch,cybertec-postgresql/pgwatch,pull-request,1582,2026-09-28,2026-10-01,[+] add `AGENTS.md` with instructions for AI coding agents,0,agent instructions only
+django/django,django/django,pull-request,19552,2025-06-11,2025-06-25,Added guidance on AI-assisted security reports to docs/internals/security.txt.,1,
+flutter/flutter,flutter/flutter,pull-request,179817,2025-12-12,2026-03-06,Add table detailing AI rule file character limits for various tools,0,"AI rule files for app developers, not contributions"
+ggml-org/llama.cpp,ggml-org/llama.cpp,issue,13774,2025-05-25,2025-12-21,Misc. bug: Streaming with tools causes pydantic-ai to mess up tool name,0,bug report or AI feature of the software
+ggml-org/llama.cpp,ggml-org/llama.cpp,pull-request,17625,2025-11-30,2025-12-21,contributing: update guidelines for AI-generated code,1,
+ghostty-org/ghostty,ghostty-org/ghostty,pull-request,8289,2025-08-19,2025-12-12,AI tooling must be disclosed for contributions,1,merged 2025-08-19: candidate artifact for the registry refresh
+ghostty-org/ghostty,ghostty-org/ghostty,pull-request,8507,2025-09-03,2025-12-12,Initial AGENTS.md,0,agent instructions only
+github/spec-kit,github/spec-kit,issue,91,2025-09-08,2025-09-20,Neutral AGENTS.md: Shouldn't it be prioritized?,0,product feature (AI tool)
+github/spec-kit,github/spec-kit,issue,298,2025-09-17,2025-09-20,Spec-Kit Clean Architecture: An deterministic evolution for AI-assisted development,0,product feature (AI tool)
+github/spec-kit,github/spec-kit,issue,372,2025-09-19,2025-09-20,Explain Why the constitution.md vs. copilot-instructions.md vs AGENTS.md,0,product feature (AI tool)
+home-assistant/core,home-assistant/core,pull-request,93156,2023-05-16,2025-09-15,Create Google Generative AI Conversation integration,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,98192,2023-08-10,2025-09-15,Adjust google_generative_ai_conversation tests which create devices,0,no rule raised
+home-assistant/core,home-assistant/core,issue,104000,2023-11-14,2025-09-15,Google Generative AI Conversation hangs startup in 2023.11,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,105787,2023-12-15,2025-09-15,Google Generative AI: Add support for Gemini Pro,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,105788,2023-12-15,2025-09-15,Google Generative AI: Add max output tokens option,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,105789,2023-12-15,2025-09-15,Google Generative AI: Add a service for prompts consisting of text and images using Gemini Pro Vision,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,109594,2024-02-04,2025-09-15,Fix Google generative AI service example,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,109771,2024-02-06,2025-09-15,Break long strings in Google generative ai conversation,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,110974,2024-02-19,2025-09-15,Google Generative AI Conversation hangs startup,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,111617,2024-02-27,2025-09-15,list index out of range on some of the calls to Google Generative AI Conversation,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,111659,2024-02-27,2025-09-15,Add icon translations to Google Generative AI Conversation,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,112251,2024-03-04,2025-09-15,Google Generative AI no return candidates,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,115705,2024-04-16,2025-09-15,Google Generative AI Conversation does not work on latest HA from Hungary,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,117644,2024-05-17,2025-09-15,LLM Tools support for Google Generative AI integration,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,117679,2024-05-18,2025-09-15,Add Google Generative AI safety settings,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,118440,2024-05-29,2025-09-15,Google generative AI assistant can't turn off or on light,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,118606,2024-06-01,2025-09-15,Error 500 when issuing commands for light using Google Generative AI,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,pull-request,119117,2024-06-08,2025-09-15,Properly handle escaped unicode characters passed to tools in Google Generative AI,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,120673,2024-06-27,2025-09-15,"Google Generative AI returns ""400 bad request"" on system control prompt",0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,121186,2024-07-04,2025-09-15,Google Generative AI and ChatGPT Error,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,121819,2024-07-11,2025-09-15,Google Generative AI - Remove text formatting to improve TTS,0,bug report or AI feature of the software
+home-assistant/core,home-assistant/core,issue,122265,2024-07-20,2025-09-15,Google Generative AI : 400 * GenerateContentRequest.tools[0].function_declarations[12].name: Invalid function name,0,bug report or AI feature of the software
+libsdl-org/SDL,libsdl-org/SDL,issue,15350,2026-04-09,2026-04-10,LLM Policy?,1,
+linkml/linkml,linkml/linkml,pull-request,3150,2026-02-07,2026-03-30,Add AI-Assisted Discussions guidelines,1,
+llvm/llvm-project,llvm/llvm-project,pull-request,91014,2024-05-03,2026-01-16,[docs] Add a section on AI-generated content to the developer policy,1,merged 2024-09-10: candidate artifact for the registry refresh
+llvm/llvm-project,llvm/llvm-project,pull-request,158842,2025-09-16,2026-01-16,"[QualGroup] Update Slides Section, Add AI Transcription Policy, Clean Up",0,"AI transcription of meetings, not contributions"
+llvm/llvm-project,llvm/llvm-project,pull-request,173109,2025-12-19,2026-01-16,[Github][CI] Add note about AI tools in good-first-issue text,1,
+microsoft/playwright,microsoft/playwright,issue,38237,2025-11-17,2026-04-30,[Feature]: cypress equivalent for AI usage with cy.prompt(),0,bug report or AI feature of the software
+microsoft/playwright,microsoft/playwright,issue,39640,2026-03-12,2026-04-30,[Feature]: Add prompt built-in reporter for AI-assisted test fixing in CI,0,bug report or AI feature of the software
+numpy/numpy,numpy/numpy,pull-request,26828,2024-07-02,2026-03-04,DOC: AI generated examples for ma.left_shift.,0,bug report or AI feature of the software
+numpy/numpy,numpy/numpy,pull-request,26830,2024-07-02,2026-03-04,DOC: AI generated examples for ma.reshape,0,bug report or AI feature of the software
+numpy/numpy,numpy/numpy,pull-request,26831,2024-07-02,2026-03-04,DOC: AI generated examples for ma.correlate.,0,bug report or AI feature of the software
+nvim-tree/nvim-tree.lua,nvim-tree/nvim-tree.lua,pull-request,3272,2026-02-16,2026-02-24,docs: explicitly state no AI review tools on PRs,1,rule on AI review tools in pull requests
+nvim-tree/nvim-tree.lua,nvim-tree/nvim-tree.lua,pull-request,3276,2026-02-23,2026-02-24,docs: AI usage policy,1,
+open-telemetry/opentelemetry-collector,open-telemetry/community,issue,2400,2024-10-15,2025-09-24,Consider a formal policy about contributions that are primarily generated by AI.,1,
+open-telemetry/opentelemetry-collector,open-telemetry/community,pull-request,2417,2024-10-26,2025-09-24,Add Generative AI/Low Effort Contribution Policy,1,merged 2024-11-08: candidate artifact for the registry refresh
+open-telemetry/opentelemetry-collector,open-telemetry/community,issue,2435,2024-11-11,2025-09-24,"Reframe LLM policy to be about quality, not tools",1,
+open-webui/open-webui,open-webui/open-webui,issue,2959,2024-06-10,2026-05-12,Feat: Ai generated suggestions?,0,bug report or AI feature of the software
+open-webui/open-webui,open-webui/open-webui,issue,7702,2024-12-08,2026-05-12,Generated Image is also Associated with the Edited AI Response Saved as a Copy,0,bug report or AI feature of the software
+open-webui/open-webui,open-webui/open-webui,issue,9120,2025-01-30,2026-05-12,LLM doesn't actually use the intermediate output generated by a tool,0,bug report or AI feature of the software
+open-webui/open-webui,open-webui/open-webui,issue,10976,2025-02-28,2026-05-12,Image generation turned on does not pass the generated image to the LLM.,0,bug report or AI feature of the software
+open-webui/open-webui,open-webui/open-webui,pull-request,14616,2025-06-02,2026-05-12,feat: add Perplexity AI model and search context usage configuration options,0,bug report or AI feature of the software
+open-webui/open-webui,open-webui/open-webui,issue,14895,2025-06-11,2026-05-12,feat: Option to use first few words of prompt as title (no AI),0,bug report or AI feature of the software
+open-webui/open-webui,open-webui/open-webui,issue,17394,2025-09-12,2026-05-12,issue: Content errors when previewing AI-generated HTML and downloading via openWebUI,0,no rule raised
+open-webui/open-webui,open-webui/open-webui,issue,20607,2026-01-12,2026-05-12,"feat: stateful artifacts and native artifact creation, editing tools (see Claude.ai)",0,bug report or AI feature of the software
+open-webui/open-webui,open-webui/open-webui,issue,24159,2026-04-26,2026-05-12,issue: AI-generated chat names is computation-heavy,0,no rule raised
+pandas-dev/pandas,pandas-dev/pandas,pull-request,62541,2025-10-01,2025-11-13,DOC: Add AGENTS.md with basic type and docstring guidelines,0,agent instructions only
+photoprism/photoprism,photoprism/photoprism,issue,3205,2023-02-18,2025-09-14,AI: Use a version of YOLO for creating labels,0,software feature
+pola-rs/polars,pola-rs/polars,pull-request,25956,2026-01-05,2026-01-26,chore: Add AI contribution policy,1,
+prettier/prettier,prettier/prettier,pull-request,18543,2025-12-29,2026-06-04,Add a section about AI usage in CONTRIBUTING.md,1,merged 2025-12-30: candidate artifact for the registry refresh
+processing/processing4,processing/processing4,pull-request,1319,2025-11-07,2025-11-10,Add `AGENTS.md` and AI usage policy,1,agent instructions with an AI usage policy
+psf/requests,psf/requests,pull-request,7253,2026-03-09,2026-05-31,AI Generated Fix,0,bug report or AI feature of the software
+psf/requests,psf/requests,pull-request,7254,2026-03-09,2026-05-31,AI Generated Fix,0,bug report or AI feature of the software
+psf/requests,psf/requests,pull-request,7255,2026-03-09,2026-05-31,AI Generated Fix,0,bug report or AI feature of the software
+psf/requests,psf/requests,pull-request,7256,2026-03-09,2026-05-31,AI Generated Fix,0,bug report or AI feature of the software
+psf/requests,psf/requests,pull-request,7257,2026-03-09,2026-05-31,AI Generated Fix,0,bug report or AI feature of the software
+psf/requests,psf/requests,pull-request,7258,2026-03-09,2026-05-31,AI Generated Fix,0,bug report or AI feature of the software
+psf/requests,psf/requests,pull-request,7259,2026-03-09,2026-05-31,AI Generated Fix,0,bug report or AI feature of the software
+psf/requests,psf/requests,pull-request,7260,2026-03-09,2026-05-31,AI Generated Fix,0,bug report or AI feature of the software
+pydata/xarray,pydata/xarray,issue,11126,2026-02-02,2026-04-02,DOC: Policy on LLM usage,1,
+pydata/xarray,pydata/xarray,pull-request,11257,2026-03-25,2026-04-02,Add AI policy,1,
+pypa/pip,pypa/pip,issue,13417,2025-06-05,2026-03-15,Should we have a policy on AI-submitted pull requests?,1,
+pypa/pip,pypa/pip,pull-request,13470,2025-07-08,2026-03-15,Include statement on AI generated issues/PRs in docs,1,merged 2025-07-10: candidate artifact for the registry refresh
+pypa/pip,pypa/pip,issue,13825,2026-02-28,2026-03-15,Consider adding an `AGENTS.md` to reduce AI slop,1,AGENTS.md proposed to reduce AI-generated submissions (names a contribution rule)
+pypa/pip,pypa/pip,pull-request,13826,2026-02-28,2026-03-15,Add a formal AI policy,1,
+pypa/pip,pypa/pip,issue,13827,2026-02-28,2026-03-15,Add an explicit AI policy to our documentation,1,
+python/cpython,python/devguide,pull-request,1451,2024-10-21,2026-05-20,Add a brief page on Generative AI usage,1,merged 2024-10-22: candidate artifact for the registry refresh
+python/cpython,python/devguide,issue,1513,2025-02-11,2026-05-20,Bug: Generative AI guidance seems too permissive,1,
+python/cpython,python/cpython,issue,137780,2025-08-14,2026-05-20,AI Generated code has emoticons. Python Windows print will abort in the default case.,0,bug report or AI feature of the software
+python/cpython,python/cpython,pull-request,139388,2025-09-28,2026-05-20,Initial AGENTS.md and CLAUDE.md with LLM agent instructions for the repo,0,agent instructions only
+python/cpython,python/devguide,pull-request,1679,2025-11-01,2026-05-20,generative-ai: Add anti pattern example,1,
+python/cpython,python/devguide,issue,1777,2026-03-31,2026-05-20,Suggested elaboration of AI policies,1,
+pytorch/pytorch,pytorch/pytorch,pull-request,155459,2025-06-09,2026-01-28,Add a stub AGENTS.md for Codex,0,agent instructions only
+pytorch/pytorch,pytorch/pytorch,pull-request,166304,2025-10-27,2026-01-28,Corrected some grammatical errors in the Agents.md file,0,agent instructions only
+pytorch/pytorch,pytorch/pytorch,pull-request,168111,2025-11-18,2026-01-28,Update AGENTS.md,0,agent instructions only
+pytorch/pytorch,pytorch/pytorch,pull-request,173547,2026-01-27,2026-01-28,Fix: skip redundant precision emulation casts to avoid Triton PassManager crash [AI assisted Fix],0,bug report or AI feature of the software
+pytorch/pytorch,pytorch/pytorch,pull-request,173577,2026-01-27,2026-01-28,Fix Handle RuntimeError in FxGraphCachePickler.dumps() for unpickleable pybind11 objects[AI generated],0,bug report or AI feature of the software
+pyvista/pyvista,pyvista/pyvista,pull-request,8319,2026-02-11,2026-08-16,Add Generative AI guidelines,1,merged 2026-02-11: candidate artifact for the registry refresh
+scikit-learn/scikit-learn,scikit-learn/scikit-learn,pull-request,31643,2025-06-24,2025-08-08,MNT instruct AI tools to not open pull requests in github PULL_REQUEST_TEMPLATE.md,1,
+scikit-learn/scikit-learn,scikit-learn/scikit-learn,issue,31679,2025-06-30,2025-08-08,AI tools like Copilot Coding Agent don't know about / don't respect our Automated Contributions Policy,1,refers to an existing Automated Contributions Policy: check at the refresh
+scipy/scipy,scipy/scipy,pull-request,24583,2026-02-13,2026-02-19,DOC: add AI policy,1,
+searxng/searxng,searxng/searxng,pull-request,5515,2025-12-04,2026-03-12,[feat] pixiv engine: add filter for AI generated images,0,software feature
+servo/servo,servo/servo,pull-request,32287,2024-05-15,2025-12-06,CONTRIBUTING: add AI contributions policy,1,merged 2024-06-27: candidate artifact for the registry refresh
+servo/servo,servo/book,pull-request,27,2024-10-15,2025-12-06,Contributing: add note about asking AI tools questions about Servo,1,
+sphinx-doc/sphinx,sphinx-doc/sphinx,pull-request,14473,2026-06-06,2026-06-08,Add AI policy page,1,
+torchgeo/torchgeo,torchgeo/torchgeo,pull-request,3632,2026-04-22,2026-06-19,Add PR template to gather AI usage disclosure,1,
+torchgeo/torchgeo,torchgeo/governance,pull-request,16,2026-05-12,2026-06-19,Add official AI policy,1,
+torchgeo/torchgeo,torchgeo/governance,pull-request,17,2026-06-17,2026-06-19,AI Policy: take 2,1,
+traefik/traefik,traefik/traefik,pull-request,13101,2026-05-05,2026-05-20,docs: add AGENTS.md contributor guide for AI agents,1,contributor guide for AI agents (names a contribution rule)
+twentyhq/twenty,twentyhq/twenty,pull-request,12888,2025-06-25,2025-07-16,feat: Add agent role assignment and database CRUD tools for AI agent nodes,0,software feature
+typescript-eslint/typescript-eslint,typescript-eslint/typescript-eslint,issue,11416,2025-07-21,2026-07-01,Docs: Establish and document expectations around use of AI in contributions,1,
+typescript-eslint/typescript-eslint,typescript-eslint/typescript-eslint,issue,12414,2026-06-08,2026-07-01,Docs: Mention AI Contribution Policy in issue/PR templates,1,
+typescript-eslint/typescript-eslint,typescript-eslint/typescript-eslint,pull-request,12424,2026-06-14,2026-07-01,docs: mention AI policy in templates,1,
+typescript-eslint/typescript-eslint,typescript-eslint/typescript-eslint,pull-request,12450,2026-06-25,2026-07-01,docs: mention AI policy in templates,1,
+webpack/webpack,webpack/webpack,pull-request,20640,2026-03-13,2026-03-14,docs: add CLAUDE.md and AGENTS.md for AI coding assistants,0,"agent instructions only (introducing pull request, layer b)"
+yt-dlp/yt-dlp,yt-dlp/yt-dlp,issue,11834,2024-12-16,2025-09-21,[youtube] Getting AI Generated English Audio and not Original German Audio ,0,bug report or AI feature of the software
+zulip/zulip,zulip/zulip,pull-request,33723,2025-02-28,2025-11-04,[WIP] counts: Capture AI credit usage in the correct month.,0,bug report or AI feature of the software

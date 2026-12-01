@@ -1,0 +1,180 @@
+project,gh_repo,policy_title,policy_url
+Adwaita,,Use of Generative AI,https://gitlab.gnome.org/GNOME/libadwaita/-/blob/main/CONTRIBUTING.md?ref_type=heads#use-of-generative-ai
+Alacritty,alacritty/alacritty,"LLM/""AI"" Contributions",https://github.com/alacritty/alacritty/blob/master/CONTRIBUTING.md#llmai-contributions
+Allium,moongardenmods/allium,AI Contributions,https://github.com/moongardenmods/allium/blob/main/CONTRIBUTING.md#ai-contributions
+Amberol,,Use of Generative AI,https://gitlab.gnome.org/World/amberol/-/blob/main/CONTRIBUTING.md#use-of-generative-ai
+Apache Airflow,apache/airflow,Gen-AI Assisted contributions,https://github.com/apache/airflow/blob/main/contributing-docs/05_pull_requests.rst#gen-ai-assisted-contributions
+Apache CouchDB,apache/couchdb,Contribution Guidelines,https://github.com/apache/couchdb/blob/main/CONTRIBUTING.md#artificial-intelligence-and-large-language-models-contributions-policy
+Apache DataFusion,,AI-Assisted contributions,https://datafusion.apache.org/contributor-guide/index.html#ai-assisted-contributions
+Apache Kvrocks,,Guidelines for AI-assisted Contributions,https://kvrocks.apache.org/community/contributing/#guidelines-for-ai-assisted-contributions
+Apache PouchDB,apache/pouchdb,Contribution Guidelines,https://github.com/apache/pouchdb/blob/master/CONTRIBUTING.md#artificial-intelligence-and-large-language-models-contributions-policy
+Apache® Software Foundation (ASF),,ASF Generative Tooling Guidance,https://www.apache.org/legal/generative-tooling.html
+Arcalibre,,"rereading: because books are art, and art is labor",https://blog.rereading.space/rereading-because-books-are-art-and-art-is-labor
+Arrow,,AI-generated code,https://arrow.apache.org/docs/dev/developers/overview.html#ai-generated-code
+Asahi Linux,,Generative AI,https://asahilinux.org/docs/project/policies/slop/
+Astropy,astropy/astropy-project,Usage of Generative AI,https://github.com/astropy/astropy-project/blob/main/policies/ai-policy.md
+attrs,python-attrs/attrs,Generative AI/LLM Policy,https://github.com/python-attrs/attrs/blob/main/.github/AI_POLICY.md
+Avoyd,,What is your policy on the use of generative AI and LLMs?,https://www.enkisoftware.com/faq#nogenAI
+Bevy,,AI Policy,https://bevy.org/learn/contribute/policies/ai/
+Bobby,hbons/Bobby,Use of Generative AI,https://github.com/hbons/Bobby?tab=contributing-ov-file#use-of-generative-ai
+Borgmatic,,AGENTS.md,https://projects.torsion.org/borgmatic-collective/borgmatic/src/branch/main/AGENTS.md
+CapyPDF,jpakkane/capypdf,AI Policy,https://github.com/jpakkane/capypdf/?tab=readme-ov-file#ai-policy
+Cataclysm: Dark Days Ahead,CleverRaven/Cataclysm-DDA,CONTRIBUTING.md,https://github.com/CleverRaven/Cataclysm-DDA/blob/master/CONTRIBUTING.md#licensing-and-authorship
+CCExtractor,,Using AI to generate PRs before and during GSoC,https://ccextractor.org/public/gsoc/ai_policy/
+CC Open Source,,Contribution Guidelines,https://opensource.creativecommons.org/contributing-code/
+Cheese Paper,,AI,https://codeberg.org/ByteOfBrie/cheese-paper#ai
+chezmoi,,Developer guide,https://www.chezmoi.io/developer-guide/
+Chimera Linux,,Mastodon Post,https://gts.chimera-linux.org/@chimera/statuses/01KK78VSB4G5S75STYEY3YTR2H
+ChiPass,,Contributing to KeePassChi,https://codeberg.org/ChiPass/ChiPass/src/branch/main/CONTRIBUTING.md
+cilium,cilium/community,Cilium Generative AI Policy,https://github.com/cilium/community/blob/main/AI-POLICY.md
+Clojure,,No Generated Code,https://clojure.org/dev/contributor_agreement#_no_generated_code
+CloudNativePG,cloudnative-pg/governance,AI Policy,https://github.com/cloudnative-pg/governance/blob/main/AI_POLICY.md
+conda,conda/conda,Generative AI policy,https://docs.conda.io/projects/conda/en/latest/dev-guide/contributing.html#generative-ai
+CPython,python/cpython,Generative AI policy,https://devguide.python.org/getting-started/generative-ai/
+CuPy,,AI Policies,https://docs.cupy.dev/en/stable/contribution.html#ai-policies
+curl,,On AI Use in CURL,https://curl.se/dev/contribute.html#on-ai-use-in-curl
+DataJourneyHQ,DataJourneyHQ/DataJourney,AI aware checklist,https://github.com/DataJourneyHQ/DataJourney/wiki/Contribution-Guidelines-(AI%E2%80%90Aware
+Decker,JohnEarnest/Decker,Contributing,https://github.com/JohnEarnest/Decker/blob/main/Readme.md#contributing
+Django,,AI-Assisted Contributions,https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/submitting-patches/#ai-assisted-contributions
+dlt,,Blog post (No policy; proactively encourages AI usage),https://blog.probabl.ai/how-you-can-embrace-ai-in-your-open-source-projects-contribution-cycle-insights-from-dlt
+do,,License and AI Policy,https://codeberg.org/cgranade/do#license-and-ai-policy
+Drupal,,Policy on the use of AI when contributing to Drupal,https://www.drupal.org/docs/develop/issues/issue-procedures-and-etiquette/policy-on-the-use-of-ai-when-contributing-to-drupal
+Dune 3D,dune3d/dune3d,"Use of large language models / generative ""AI""",https://github.com/dune3d/dune3d/blob/main/CONTRIBUTING.md#use-of-large-language-models--generative-ai
+EasyBuild,,EasyBuild AI Policy,https://docs.easybuild.io/policies/ai/
+Elastic,,Use of Generative AI,https://gitlab.gnome.org/World/elastic#use-of-generative-ai
+Elementary OS,,Generative AI Policy,https://docs.elementary.io/contributor-guide/development/generative-ai-policy
+EmulatorKit,,ContributionRules,https://codeberg.org/EtchedPixels/EmulatorKit/src/branch/master/ContributionRules
+Endless Sky,endless-sky/endless-sky,On AI-generated/assisted content,https://github.com/endless-sky/endless-sky/blob/master/docs/CONTRIBUTING.md#on-ai-generatedassisted-content
+Evi,,Using AI,https://codeberg.org/evi-editor/evi/src/branch/master/CONTRIBUTING.md#using-ai
+FastAPI,,Automated Code and AI,https://tiangolo.com/open-source/contributing/#automated-code-and-ai
+Fennel,,Contribution Transparency,https://git.sr.ht/~technomancy/fennel/tree/main/item/CONTRIBUTING.md#contribution-transparency
+Firefox,mozilla-firefox/firefox,Firefox AI Coding Policy,https://firefox-source-docs.mozilla.org/contributing/ai-coding.html
+Flutter,flutter/flutter,AI contribution guidelines,https://github.com/flutter/flutter/blob/master/docs/contributing/Tree-hygiene.md#ai-contribution-guidelines
+Forgejo,,AI Agreement,https://codeberg.org/forgejo/governance/src/branch/main/AIAgreement.md
+Fractal,,LLM Contributions,https://gitlab.gnome.org/World/fractal/-/blob/main/CONTRIBUTING.md#llm-contributions
+gaypanel,,Things that aren't allowed,https://codeberg.org/pastthepixels/gaypanel/src/branch/main/CONTRIBUTING.md#things-that-aren-t-allowed
+GDAL,,AI/LLM tool policy,https://gdal.org/en/stable/community/ai_tool_policy.html
+Gedit,,Gedit Development Guidelines - No Large Language Models AI tools,https://gitlab.gnome.org/World/gedit/gedit/-/blob/master/docs/guidelines/no-llm-tools.md
+Gentoo Linux,,AI Policy,https://wiki.gentoo.org/wiki/Project:Council/AI_policy
+Ghostty,ghostty-org/ghostty,AI Usage Policy,https://github.com/ghostty-org/ghostty/blob/main/AI_POLICY.md
+GIMP,,Contribution Guidelines,https://gitlab.gnome.org/GNOME/gimp/-/blob/master/.gitlab/merge_request_templates/default.md?plain=1#L11-12
+Gitea,go-gitea/gitea,AI Contribution Policy,https://github.com/go-gitea/gitea/blob/main/CONTRIBUTING.md#ai-contribution-policy
+Gitte,,Contributing,https://codeberg.org/ckruse/Gitte/src/branch/main/README.md#contributing
+Glasgow Interface Explorer,,Contributing code or documentation,https://glasgow-embedded.org/latest/contribute.html#contributing-code-or-documentation
+GNOME Extensions,,Review Guidelines,https://gjs.guide/extensions/review-guidelines/review-guidelines.html#extensions-must-not-be-ai-generated
+GNOME Loupe,,Use of Generative AI,https://gitlab.gnome.org/GNOME/loupe/-/blob/main/CONTRIBUTING.md?ref_type=heads#use-of-generative-ai
+GNU Binutils,,LLM Generated Content,https://sourceware.org/binutils/wiki/LLM_Generated_Content
+goose,block/goose,How to Use AI with goose,https://github.com/block/goose/blob/main/HOWTOAI.md
+GoToSocial,,Code of Conduct,https://codeberg.org/superseriousbusiness/gotosocial/src/branch/main/CODE_OF_CONDUCT.md
+Gram,,Strict No LLM / No AI Policy,https://codeberg.org/GramEditor/gram/src/branch/main/CODE_OF_CONDUCT.md#strict-no-llm-no-ai-policy
+Halloy,squidowl/halloy,AI,https://halloy.chat/contributing#ai
+Highscore,,Use of Generative AI,https://gitlab.gnome.org/World/highscore/-/blob/main/CONTRIBUTING.md?ref_type=heads#use-of-generative-ai
+hit-counter.net,,AI Policy,https://www.hit-counter.net/aipolicy.php
+Homebrew,Homebrew/brew,(AI/LLM) usage,https://github.com/Homebrew/brew/blob/main/CONTRIBUTING.md#artificial-intelligencelarge-language-model-aillm-usage
+Icechunk,,AI Usage/Contribution Policy,https://icechunk.io/en/latest/ai-policy/
+Iceshrimp,,"""AI"" policy",https://kb.iceshrimp.dev/s/63ae7f15-e1f1-45d6-ae26-d3a3b35d2e02/doc/ai-policy-paZIKo68tk
+Idris,idris-lang/Idris2,Things We Will Not Accept,https://github.com/idris-lang/Idris2/blob/main/CONTRIBUTING.md#things-we-will-not-accept
+Inkscape,,Mastodon Post,https://social.treehouse.systems/@dysfun/116182391411729473
+Inochi2D,Inochi2D/inochi2d,On Generative AI,https://github.com/Inochi2D/inochi2d/blob/main/CONTRIBUTING.md#on-generative-ai
+Iocaine,,Contributing to the project,https://git.madhouse-project.org/iocaine/iocaine/src/branch/main/CONTRIBUTING.md
+IREE (Intermediate Representation Execution Environment),,AI tool use,https://iree.dev/developers/general/contributing/#ai-tool-use
+Jellyfin,,"Jellyfin LLM/""AI"" Development Policy",https://jellyfin.org/docs/general/contributing/llm-policies/
+Joomla,,Generative AI policy,https://developer.joomla.org/generative-ai-policy.html
+Jqwik,jqwik-team/jqwik,Contributing,https://github.com/jqwik-team/jqwik/blob/main/CONTRIBUTING.md
+jsoup,jhy/jsoup,Use of AI,https://github.com/jhy/jsoup/blob/master/.github/CONTRIBUTING.md#use-of-ai
+Kornia,kornia/kornia,AI_POLICY.md,https://github.com/kornia/kornia/blob/main/AI_POLICY.md
+Krita,,AI Moratorium,https://invent.kde.org/graphics/krita#user-content-ai-moratorium
+Kubernetes,,AI Guidance,https://www.kubernetes.dev/docs/guide/pull-requests/#ai-guidance
+Leiningen,,Contributing,https://codeberg.org/leiningen/leiningen/src/branch/stable/CONTRIBUTING.md#contributing
+libadwaita,,Use of Generative AI,https://gitlab.gnome.org/GNOME/libadwaita/-/blob/main/CONTRIBUTING.md?ref_type=heads#use-of-generative-ai
+libmanette,,Use of Generative AI,https://gitlab.gnome.org/GNOME/libmanette/-/blob/main/CONTRIBUTING.md?ref_type=heads#use-of-generative-ai
+libxml2,,Strict No LLM / No AI Policy,https://gitlab.gnome.org/GNOME/libxml2#strict-no-llm--no-ai-policy
+Lighthouse,team-crystalline/Lighthouse,"A quick ""Constitution"" for Lighthouse",https://github.com/team-crystalline/Lighthouse/tree/master?tab=readme-ov-file#a-quick-constitution-for-lighthouse
+LinkML,linkml/linkml,AI Covenant,https://github.com/linkml/linkml/blob/main/AI_COVENANT.md
+Linux Kernel,,AI Coding Assistants,https://kernel.org/doc/html/next/process/coding-assistants.html
+Linux man-pages,,AI - artificial intelligence policy,https://git.kernel.org/pub/scm/docs/man-pages/man-pages.git/tree/CONTRIBUTING.d/ai
+LLVM,,LLVM AI Tool Use Policy,https://llvm.org/docs//AIToolPolicy.html
+Lobsters,lobsters/lobsters,Getting oriented,https://github.com/lobsters/lobsters/blob/main/CONTRIBUTING.md#getting-oriented
+LÖVE,love2d/love,Contributing,https://github.com/love2d/love#contributing
+Makko,,Contributor Policy Agreement,https://forge.starlightnet.work/Team/Meta/src/branch/master/Contribution-Policy-Agreement.md
+Matplotlib,,Restrictions on Generative AI Usage,https://matplotlib.org/devdocs/devel/contribute.html#generative-ai
+MDAnalysis,MDAnalysis/mdanalysis,MDAnalysis AI-generated contributions policy,https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md
+Mesa,,Submitting Patches,https://gitlab.freedesktop.org/mesa/mesa/-/blob/main/docs/submittingpatches.rst?ref_type=heads#id2
+mGBA,mgba-emu/mgba,Contribution Guidelines,https://github.com/mgba-emu/mgba/blob/master/CONTRIBUTING.md#filing-pull-requests
+MicroPython,micropython/micropython,Generative AI Policy,https://github.com/micropython/micropython/wiki/ContributorGuidelines#generative-ai-policy
+Migraine Log,,Use of Generative AI,https://gitlab.com/mglog/org.zerodogg.migraineLog/-/blob/main/CONTRIBUTING.md?ref_type=heads#use-of-generative-ai
+Mikan,,Contributing,https://codeberg.org/1lab/mikan/src/branch/main/CONTRIBUTING.md
+MirBSD,,More on the so-called “AI” craze,https://mbsd.evolvis.org/permalinks/wlog2021_e20240726.htm#e20240726_wlog2021
+Molecular Nodes,BradyAJohnston/MolecularNodes,MolecularNodes AI-generated contributions policy,https://github.com/BradyAJohnston/MolecularNodes/blob/main/AI_POLICY.md
+Musl,,"Re: Proposed ""AI"" policies",https://www.openwall.com/lists/musl/2026/03/01/4
+napari,,AI use policy and guidelines,https://napari.org/dev/developers/contributing/ai.html
+NetBSD,,NetBSD Commit Guidelines,https://www.netbsd.org/developers/commit-guidelines.html
+NumPy,,AI Policy,https://numpy.org/devdocs/dev/ai_policy.html
+nvim-tree,nvim-tree/nvim-tree.lua,AI Usage Policy: Highly Discouraged,https://github.com/nvim-tree/nvim-tree.lua?tab=contributing-ov-file#ai-usage-policy-highly-discouraged
+OCaml,ocaml/ocaml,Guidelines relevant to AI-assisted contributions,https://github.com/ocaml/ocaml/blob/trunk/AI.md
+Open edX,openedx/.github,AI Contribution Policy,https://github.com/openedx/.github/blob/master/AI_POLICY.md
+OpenInfra,,Policy for AI Generated Content,https://openinfra.org/legal/ai-policy
+OpenJDK,,OpenJDK Interim Policy on Generative AI,https://openjdk.org/legal/ai
+OpenTTD,OpenTTD/OpenTTD,Use of AI,https://github.com/OpenTTD/OpenTTD/blob/master/CONTRIBUTING.md#use-of-ai
+Oxide,,Using LLMs at Oxide,https://rfd.shared.oxide.computer/rfd/0576
+Pandas,,Automated contributions policy,https://pandas.pydata.org/docs/dev/development/contributing.html#automated-contributions-policy
+Pandemonium Engine,Relintai/pandemonium_engine,Contributions: Use of AI content generators,https://github.com/Relintai/pandemonium_engine#contributions-use-of-ai-content-generators
+pgwatch,cybertec-postgresql/pgwatch,ARTIFICIAL INTELLIGENCE & AUTOMATION POLICY (V1.0),https://github.com/cybertec-postgresql/pgwatch/blob/master/AI_POLICY.md
+pip,pypa/pip,Generative AI/LLM Policy,https://github.com/pypa/pip/blob/main/AI_POLICY.md
+pip-tools,,LLM Generated Contributions,https://pip-tools.readthedocs.io/en/latest/contributing/#project-contribution-guidelines
+pkgconf,pkgconf/pkgconf,Instructions for agentic systems,https://github.com/pkgconf/pkgconf/blob/master/CONTRIBUTING.md#instructions-for-agentic-systems
+Poezio,,Use of Generative AI,https://codeberg.org/poezio/poezio#use-of-generative-ai
+Polars,pola-rs/polars,AI Usage Policy,https://github.com/pola-rs/polars/blob/8425c750b9c5d28c79428998fda2320d076d4178/AI_POLICY.md
+Polyphony,,Polyphony Contributor Code of Conduct,https://codeberg.org/polyphony/.profile/src/branch/main/CODE_OF_CONDUCT.md
+postmarketOS,,AI Policy,https://docs.postmarketos.org/policies-and-processes/development/ai-policy.html
+Processing/p5.js,processing/processing4,AI Usage Policy,https://github.com/processing/processing4/blob/main/AI_USAGE_POLICY.md
+Pytest,pytest-dev/pytest,AI/LLM-Assisted Contributions Policy,https://github.com/pytest-dev/pytest/blob/main/CONTRIBUTING.rst#aillm-assisted-contributions-policy
+PyTorch,pytorch/pytorch,AI-Assisted Development,https://github.com/pytorch/pytorch/blob/main/CONTRIBUTING.md#ai-assisted-development
+PyVista,pyvista/pyvista,Generative AI,https://github.com/pyvista/pyvista/blob/main/CONTRIBUTING.rst#generative-ai
+QEMU,,Use of AI-generated content,https://www.qemu.org/docs/master/devel/code-provenance.html#use-of-ai-generated-content
+QGIS,qgis/QGIS-Enhancement-Proposals,QGIS Enhancement: AI tool use policy,https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-408-ai-tool-policy.md
+qutip,qutip/qutip,AI Tools Usage Policy,https://github.com/qutip/qutip/blob/master/CONTRIBUTING.md#ai-tools-usage-policy
+Redox OS,,AI Policy,https://gitlab.redox-os.org/redox-os/redox/-/blob/master/CONTRIBUTING.md#ai-policy
+Requests,psf/requests,Generative AI/LLM Policy,https://github.com/psf/requests/blob/main/.github/AI_POLICY.md
+ruff,astral-sh/.github,AI Policy,https://github.com/astral-sh/.github/blob/main/AI_POLICY.md
+Schism Tracker,schismtracker/schismtracker,AGENTS.md,https://github.com/schismtracker/schismtracker/blob/master/AGENTS.md
+SciActive,,Human Contribution Policy,https://sciactive.com/human-contribution-policy/
+scikit-image,,AI Policy,https://scikit-image.org/docs/dev/development/contribute.html#ai-policy
+scikit-learn,,Automated Contributions Policy,https://scikit-learn.org/dev/developers/contributing.html#automated-contributions-policy
+SciPy,,AI Policy,https://scipy.github.io/devdocs/dev/conduct/ai_policy.html
+SDL,libsdl-org/SDL,PR Template,https://github.com/libsdl-org/SDL/blob/main/.github/PULL_REQUEST_TEMPLATE.md
+SDL_net,libsdl-org/SDL_net,AGENTS.md,https://github.com/libsdl-org/SDL_net/blob/main/AGENTS.md
+SearXNG,searxng/searxng,AI Policy,https://github.com/searxng/searxng/blob/master/AI_POLICY.rst
+Sentinel,,AI guidelines,https://codeberg.org/cr1901/sentinel/src/branch/main/CONTRIBUTING.md#ai-guidelines
+Servo,,AI Contributions,https://book.servo.org/contributing/getting-started.html#ai-contributions
+Skarnet,,,
+Smederee,,Contribution guide,https://smeder.ee/~jan0sch/smederee/files/CONTRIBUTING.md
+snac,,Contributing to snac,https://codeberg.org/grunfink/snac2/src/branch/master/CONTRIBUTING.md
+Sphinx,sphinx-doc/sphinx,AI Policy,https://github.com/sphinx-doc/sphinx/blob/master/doc/internals/ai-policy.rst
+STAC,stac-utils/stac-utils.github.io,AI/LLM tool policy,https://github.com/stac-utils/stac-utils.github.io/blob/main/docs/ai-contribution-policy.md
+stb,nothings/stb,AI AND LLM ARE FORBIDDEN,https://github.com/nothings/stb/blob/master/CONTRIBUTING.md#ai-and-llm-are-forbidden
+SymPy,,AI Generated Code and Communication Policy,https://docs.sympy.org/dev/contributing/ai-generated-code-policy.html
+Teamtype,teamtype/teamtype,Generative AI/LLM policy,https://github.com/teamtype/teamtype/blob/main/CONTRIBUTING.md#generative-aillm-policy
+Telegraf,influxdata/telegraf,AI Generated Code,https://github.com/influxdata/telegraf?tab=contributing-ov-file#ai-generated-code
+Tenacity,,The Use of LLMs and AI in Contributions,https://codeberg.org/tenacityteam/tenacity/src/branch/main/CONTRIBUTING.md#the-use-of-llms-and-ai-in-contributions
+TorchGeo,torchgeo/governance,AI Policy,https://github.com/torchgeo/governance/blob/main/AI-POLICY.md
+Tusky,,AI policy,https://codeberg.org/tusky/Tusky/src/branch/develop/CONTRIBUTING.md#ai-policy
+ty,astral-sh/.github,AI Policy,https://github.com/astral-sh/.github/blob/main/AI_POLICY.md
+typescript-eslint,,AI Contribution Policy,https://typescript-eslint.io/contributing/ai-policy/
+Unbound,,LLM Policy,https://nlnetlabs.nl/llm-policy/
+Unison,bcpierce00/unison,LLM usage,https://github.com/bcpierce00/unison/blob/master/CONTRIBUTING.md#llm-usage
+University of Alaska Anchorage,uaanchorage/GSoC,GSoC/Acceptable-and-Ethical-AI-Use-Policy.md,https://github.com/uaanchorage/GSoC/blob/main/Acceptable-and-Ethical-AI-Use-Policy.md
+uv,astral-sh/.github,AI Policy,https://github.com/astral-sh/.github/blob/main/AI_POLICY.md
+Veloren,,Contributing,https://gitlab.com/veloren/veloren/-/blob/master/CONTRIBUTING.md?ref_type=heads#do-not-commit-tainted-content-to-the-repository
+Vim Classic,,Free of generative AI,https://sr.ht/~sircmpwn/vim-classic/
+Wafrn,,AI Contributions Policy,https://codeberg.org/wafrn/wafrn/src/branch/main/CONTRIBUTING.md
+Wagtail,,Use of generative AI,https://docs.wagtail.org/en/latest/contributing/general_guidelines.html#general-coding-guidelines
+Wikipedia,,Artificial Intelligence,https://en.wikipedia.org/wiki/Wikipedia:Artificial_intelligence
+WP1,openzim/wp1,Usage of LLMs/AI coding assistants,https://github.com/openzim/wp1/blob/main/CONTRIBUTING.md#usage-of-llmsai-coding-assistants
+x86css,,What ai/model/llm do you use?,https://lyra.horse/x86css/#ai
+Xarray,pydata/xarray,AI Usage Policy,https://github.com/pydata/xarray/blob/main/doc/contribute/ai-policy.md
+XScreenSaver,,FAQ: 25.,https://www.jwz.org/xscreensaver/faq.html#writing-savers
+yt-dlp,yt-dlp/yt-dlp,AUTOMATED CONTRIBUTIONS (AI / LLM) POLICY,https://github.com/yt-dlp/yt-dlp/blob/master/CONTRIBUTING.md#automated-contributions-ai--llm-policy
+Zig,,Strict No LLM / No AI Policy,https://ziglang.org/code-of-conduct/#strict-no-llm-no-ai-policy
+Ziglings,,AI-Generated Content,https://codeberg.org/ziglings/exercises/src/branch/main/CONTRIBUTING.md#ai-generated-content
+Zulip,zulip/zulip,AI use policy and guidelines,https://github.com/zulip/zulip/blob/main/CONTRIBUTING.md#ai-use-policy-and-guidelines

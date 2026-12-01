@@ -1,0 +1,22 @@
+id,repo,path,new_date,basis,commit,note
+A212,photoprism/photoprism,.github/copilot-instructions.md,2026-07-28,first rule in the file,88817f96acac0e66986c56ab942e1cd347b201a5,the 2025-09-14 version holds no rule on AI contributions; 'Do not add AI-authorship trailers' first appears in this commit
+A230,wailsapp/wails,AGENTS.md,2026-07-29,first rule in the file,05223af5d1add3a27b01e4743dcc8e89b87d77c4,the 2026-04-29 version holds no rule on AI contributions; the dedicated agent identity first appears in this commit
+A199,LizardByte/Sunshine,AGENTS.md,2026-06-26,first rule in the file,a991a9622cd01f06217d32e1a129b6601b8683e6,introducing commit of the first rule-stating version (the date was already corrected)
+A129,pytorch/pytorch,CONTRIBUTING.md,2026-01-28,landing,1789a39db26f595ff92e241d869e5c6e3579df43,introducing commit is on the first-parent history (PyTorch extracted at the freeze)
+A130,pytorch/pytorch,AI_POLICY.md,2026-07-15,landing,ffc572d6aba76129928e0caaa96a93bd0585f903,introducing commit is on the first-parent history (PyTorch extracted at the freeze)
+A196,kornia/kornia,.github/copilot-instructions.md,2025-12-30,first rule in the file,d416945ee1e184627dd150dc85dc8fefc96258ae,commit of the first rule-stating version (the date was already corrected)
+A185,go-gitea/gitea,AGENTS.md,2026-02-14,first rule in the file,1d4b8486f0fc64012418c560396938e0096cc110,commit of the first rule-stating version (the date was already corrected)
+A172,conda/conda,.github/copilot-instructions.md,2026-02-23,first rule in the file,c35ac19fec86eaeee718bac41696301b8fcd84be,commit of the first rule-stating version (the date was already corrected)
+A233,webpack/webpack,AGENTS.md,2026-03-30,first rule in the file,888d73c2fc00d2929b281ee47a7da50edae90b22,commit of the first rule-stating version (the date was already corrected)
+A229,twentyhq/twenty,CLAUDE.md,2026-08-19,first rule in the file,ab0108df0d8d29e50feec05669c97aaf1d9969a2,commit of the first rule-stating version (the date was already corrected)
+A206,microsoft/winget-cli,.github/copilot-instructions.md,2026-09-22,first rule in the file,4ecfcbe9bdc39f1a69478ada36cb357fcb685654,commit of the first rule-stating version (the date was already corrected)
+A197,kornia/kornia,AGENTS.md,2026-10-21,first rule in the file,b8c85332a89d2b41696860592f212a988141e62c,commit of the first rule-stating version (the date was already corrected)
+A224,swc-project/swc,AGENTS.md,2026-11-07,first rule in the file,181e61575b1ebd3cec7a98f24b822aa45d31149a,commit of the first rule-stating version (the date was already corrected)
+A167,apache/airflow,AGENTS.md,2026-02-27,first rule in the file,5eed7c76b690c6c691b3916a237aae79867f4465,commit of the first rule-stating version (the date was already corrected)
+A226,tldraw/tldraw,AGENTS.md,2026-04-27,first rule in the file,2ef85109f888f1d43900d687969990229e1eff74,commit of the first rule-stating version (the date was already corrected)
+A210,pandas-dev/pandas,AGENTS.md,2026-08-14,first rule in the file,518f2a3cb9504555b40c1d5aaab4690245a7d265,commit of the first rule-stating version (the date was already corrected)
+A191,Homebrew/brew,AGENTS.md,2026-09-04,first rule in the file,f4854f506b14b8d8b0c7dd5802975b49a19a5195,commit of the first rule-stating version (the date was already corrected)
+A234,zulip/zulip,AGENTS.md,2026-09-07,first rule in the file,c90404df68de08e6938f744f206335af3263cf60,commit of the first rule-stating version (the date was already corrected)
+A214,pydata/xarray,AGENTS.md,2026-10-18,first rule in the file,8da2d0d2fa93665c6ae73b86d268a6154460e7c9,commit of the first rule-stating version (the date was already corrected)
+A173,conda/conda,AGENTS.md,2026-07-30,first rule in the file,9de665f9b7d69751609830938c3b3d9264f74fa5,commit of the first rule-stating version (the date was already corrected)
+A205,microsoft/playwright,AGENTS.md,2026-08-07,first rule in the file,5a617bb6b5b9910f341bbb26311f8c60b62471a3,the rule first reached the default branch in CLAUDE.md on 2026-08-07; the file was renamed to AGENTS.md on 2026-10-06

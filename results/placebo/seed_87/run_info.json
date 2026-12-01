@@ -1,0 +1,62 @@
+{
+ "confirm": null,
+ "dry_run": true,
+ "light": true,
+ "seed_placebo": 87,
+ "code_hash": "5999564a48566031be9eca8a828ea77716cf241bf2e28c6b7202199e63ae6486",
+ "B": 199,
+ "R": 199,
+ "config": {
+  "START": "2019-01",
+  "END": "2026-10",
+  "windows": [
+   [
+    0,
+    6
+   ],
+   [
+    7,
+    12
+   ]
+  ],
+  "base": "g-1",
+  "activity_min": 2.0,
+  "adoption_from": "2023-01",
+  "early_cut": "2026-01",
+  "control_activity_year": [
+   "2025-01",
+   "2025-12"
+  ],
+  "SESOI": {
+   "count": 0.12,
+   "share": NaN,
+   "log_odds": 0.12
+  },
+  "rr_mbar": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "pre": [
+   -6,
+   -2
+  ],
+  "match_k": 3,
+  "min_window_adopters": 3,
+  "hazard_from": "2023-01",
+  "survival_from": "2022-01",
+  "automation_max": 0.5,
+  "revert_followup_days": 90,
+  "seed_boot": 20261216,
+  "seed_ri": 20261217,
+  "seed_placebo": 77
+ },
+ "end": "2026-10",
+ "extracted": "2026-11-10",
+ "treatment_file": "/home/claude/work/paperA/build/treatment_A.csv",
+ "treatment_sha256": "21fe0c5e8f720677893fe5f09dfbe6f1e4dd4214d32459e55e7ba4519c2a3fa7",
+ "adjudicated": false,
+ "n_units": 111,
+ "seconds": 178,
+ "label": "PLACEBO RUN: repositories without a rule, treatment rows assigned at random; not results"
+}

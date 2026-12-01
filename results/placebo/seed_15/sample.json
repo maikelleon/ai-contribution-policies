@@ -1,0 +1,53 @@
+{
+ "registry_repositories_with_a_rule": 112,
+ "rule_outside_the_repository_or_intake_closed": 2,
+ "not_in_panel": [],
+ "panel_end": "2026-10",
+ "adopters_in_panel": 55,
+ "adopters_adopting_after_panel_end": 1,
+ "adopters_active": 21,
+ "never_treated_in_panel": 56,
+ "never_treated_active": 32,
+ "by_family_active": {
+  "pooled": 21,
+  "ban": 8,
+  "conditional_mandatory": 5,
+  "conditional_other": 8,
+  "conditional": 13
+ },
+ "balanced": {
+  "[0,6]": {
+   "pooled": 18,
+   "ban": 7,
+   "conditional_mandatory": 3,
+   "conditional_other": 8,
+   "conditional": 11
+  },
+  "[7,12]": {
+   "pooled": 3,
+   "ban": 1,
+   "conditional_mandatory": 1,
+   "conditional_other": 1,
+   "conditional": 2
+  }
+ },
+ "mailing_list_or_mirror_adopters": 0,
+ "inherited_adopters": 1,
+ "content_changed_later_adopters": 2,
+ "agent_accounts": {
+  "author_months": 64492,
+  "agent_author_months": 125,
+  "repositories": 111,
+  "repositories_with_agent_accounts": 30,
+  "first_month": "2025-07",
+  "author_series_equal_to_author_month_files": 1.0
+ },
+ "adoption_year_active": {
+  "2023": 0,
+  "2024": 1,
+  "2025": 4,
+  "2026": 16
+ },
+ "cohorts_active": 10,
+ "label": "PLACEBO RUN: repositories without a rule, treatment rows assigned at random"
+}

@@ -1,0 +1,12 @@
+sample: {'adopters_active': 23, 'never_treated_active': 30, 'balanced': {'[0,6]': {'pooled': 15, 'ban': 3, 'conditional_mandatory': 4, 'conditional_other': 8, 'conditional': 12}, '[7,12]': {'pooled': 8, 'ban': 2, 'conditional_mandatory': 1, 'conditional_other': 5, 'conditional': 6}}}
+  main commits 34 s
+  contrasts commits 47 s
+  main contributors 80 s
+  contrasts contributors 92 s
+  main newcomers 125 s
+  contrasts newcomers 137 s
+  main reverted 165 s
+  contrasts reverted 165 s
+  period and position done 165 s
+  incumbent exit done 168 s
+done: ../out/placebo/seed_65 cells 40 contrasts 10 secondary 4 robustness 0 seconds 168

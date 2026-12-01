@@ -1,0 +1,5 @@
+analysis,cell,outcome,n_adopters,incumbents_post,exits_post,est,se,ci95_lo,ci95_hi,ci90_lo,ci90_hi,mde,ri_p,sesoi,tost_equivalent,p_boot_two,p_boot_neg,p_boot_pos,class
+incumbent exit,pooled,exit within six months (log odds ratio),9,115,79,0.8218760237967194,0.49945120696014483,-0.20294630359966534,1.8153675462750403,0.04245930465061211,1.632293069737482,1.3984633794884054,0.19,0.12,False,0.09,0.96,0.045,not resolved
+incumbent exit,ban,exit within six months (log odds ratio),0,0,0,,,,,,,,,0.12,False,,,,not estimated
+incumbent exit,conditional,exit within six months (log odds ratio),9,115,79,0.8218760237967194,0.49945120696014483,-0.20294630359966534,1.8153675462750403,0.04245930465061211,1.632293069737482,1.3984633794884054,0.22,0.12,False,0.09,0.96,0.045,not resolved
+incumbent exit,"pooled, accounts of AI coding agents removed",exit within six months (log odds ratio),9,115,79,0.8212704058755198,0.4995729834706824,-0.20304445213083394,1.8152356468122133,0.04136387060439346,1.633713831640011,1.3988043537179107,0.2,0.12,False,0.09,0.96,0.045,not resolved

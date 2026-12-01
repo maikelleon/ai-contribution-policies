@@ -1,0 +1,2 @@
+sample: {'adopters_active': 84, 'never_treated_active': 54, 'balanced': {'[0,6]': {'pooled': 64, 'ban': 20, 'conditional_mandatory': 23, 'conditional_other': 21, 'conditional': 44}, '[7,12]': {'pooled': 15, 'ban': 9, 'conditional_mandatory': 0, 'conditional_other': 6, 'conditional': 6}}}
+flow only: /home/claude/work/paperA/analysis/../out/flow

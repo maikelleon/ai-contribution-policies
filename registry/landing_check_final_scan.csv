@@ -1,0 +1,16 @@
+id,repo,commit,item_date,landing_day,on_mainline,gap_days,note
+R01,curl/curl,a9aafbea952643753d87262619ed310640748be4,2025-05-15,2025-05-15,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R02,ghostty-org/ghostty,e71c23802f67d2f32e06fc8de50cc182ef4f6be3,2025-08-19,2025-08-19,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R03,llvm/llvm-project,829ea59ddaf0ddfa1d9316a9260bd3ba17562ffe,2024-09-10,2024-09-10,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R04,open-telemetry/community,b4abf250fb6aa859b2a3e9ac0fdfe197b3fec882,2024-11-08,2024-11-08,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R05,prettier/prettier,26321b02f890063f4cfdcb5c613a1c09d08b57e6,2025-12-30,2025-12-30,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R06,pypa/pip,288796460914ccca744f70e6318f0f2f8003039e,2025-07-10,2025-07-10,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R07,python/devguide,1ffa42a43a2afe531ddcb11f4b989606e8b3d9ce,2024-10-22,2024-10-22,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R08,pyvista/pyvista,fa3b6b0b7aca8a36ecb8101f7a1cd296e3f822eb,2026-02-11,2026-02-11,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R09,scikit-learn/scikit-learn,36104b5788293cb1050b2533d63b281658511fd2,2024-06-19,2024-06-19,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R10,servo/servo,9ff900e166b2e11b7c902512c4ca71a1cf975338,2024-06-27,2024-06-27,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R11,simdjson/simdjson,5891d4b64befe9635c1c08333f9561a82877d211,2026-02-26,2026-02-26,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R12,php/php-src,04ae8d952c55c9f9ef442816131d02bb2d8b1d6b,2026-03-24,2026-03-24,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+R13,antiwork/gumroad,80da0b3c26467ba6a9885a126f824a2d348e4093,2025-08-25,2025-08-25,1,0,commit on the first-parent history of the default branch; landing day equals the item date
+A129,pytorch/pytorch,1789a39db26f595ff92e241d869e5c6e3579df43,2026-01-28,2026-01-28,1,0,extracted at the freeze (November 30); commit on the first-parent history; landing day equals the item date
+A130,pytorch/pytorch,ffc572d6aba76129928e0caaa96a93bd0585f903,2026-07-15,2026-07-15,1,0,extracted at the freeze (November 30); commit on the first-parent history; landing day equals the item date

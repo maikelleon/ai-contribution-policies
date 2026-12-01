@@ -1,0 +1,50 @@
+project,gh_repo,policy_where,source
+Gentoo,gentoo/gentoo,wiki:Project:Council/AI_policy,council vote via LWN 970072
+NetBSD,NetBSD/src,site:commit-guidelines,project announcement
+QEMU,qemu/qemu,docs/devel/code-provenance.rst,merged late Jun 2025 per qemu-devel
+Servo,servo/servo,servo/book getting-started.md,TSC minutes 2024-04-29
+Ghostty,ghostty-org/ghostty,AI_POLICY.md,git+press; escalations 2026-01-22 and 2026-02-15
+curl,curl/curl,docs contribute,Stenberg blog
+yt-dlp,yt-dlp/yt-dlp,CONTRIBUTING.md#automated-contributions,slopfree index
+OpenTTD,OpenTTD/OpenTTD,CONTRIBUTING.md#use-of-ai,slopfree index
+Cataclysm-DDA,CleverRaven/Cataclysm-DDA,CONTRIBUTING.md,slopfree ~2023
+SDL,libsdl-org/SDL,.github/PULL_REQUEST_TEMPLATE.md+AGENTS.md,slopfree index
+Alacritty,alacritty/alacritty,CONTRIBUTING.md#llmai-contributions,melissawm registry
+stb,nothings/stb,CONTRIBUTING.md,melissawm registry
+llama.cpp,ggml-org/llama.cpp,CONTRIBUTING.md,codenote timeline
+tldraw,tldraw/tldraw,repo settings + issue 7695,codenote timeline
+Loupe,GNOME/loupe,CONTRIBUTING.md,GNOME discourse
+libadwaita,GNOME/libadwaita,CONTRIBUTING.md#use-of-generative-ai,GNOME discourse template wave
+gedit,GNOME/gedit,docs/guidelines/no-llm-tools.md,melissawm registry
+Zig,ziglang/zig,ziglang.org code-of-conduct,press ~Apr 2026
+OpenJDK,openjdk/jdk,openjdk.org/legal/ai,InfoQ Jun 2026
+LOVE,love2d/love,README#contributing,oss-ai-policies
+Lobsters,lobsters/lobsters,CONTRIBUTING.md,slopfree index
+CPython,python/cpython,python/devguide ai-tools page,devguide
+LLVM,llvm/llvm-project,llvm/docs/AIToolPolicy.md,Phoronix + commit 18695b27d565
+Linux,torvalds/linux,Documentation/process/coding-assistants.rst,lkml v2 Dec 2025; merged ~7.0
+Kubernetes,kubernetes/kubernetes,kubernetes.dev contributor guide,k8s guidance + blog 2026-06-26
+Homebrew,Homebrew/brew,CONTRIBUTING.md,melissawm registry
+matplotlib,matplotlib/matplotlib,PR 30699 policy doc,matplotlib PR 30699
+NumPy,numpy/numpy,doc dev/ai_policy,melissawm registry
+SciPy,scipy/scipy,doc dev/conduct/ai_policy,melissawm registry
+SymPy,sympy/sympy,doc contributing ai-generated-code-policy,melissawm registry
+pip,pypa/pip,AI_POLICY.md,melissawm registry
+typescript-eslint,typescript-eslint/typescript-eslint,docs ai-policy page,codenote timeline
+WordPress,WordPress/wordpress-develop,make.wordpress.org handbook,handbook publication
+HomeAssistant,home-assistant/core,developers.home-assistant ai_policy,HA developers docs repo
+Godot,godotengine/godot,contributing docs + blog,project blog
+Bevy,bevyengine/bevy,bevy.org contribute/policies/ai,bevy-website repo
+scikit-learn,scikit-learn/scikit-learn,project docs,melissawm registry
+NewPipe,TeamNewPipe/NewPipe,CONTRIBUTING.md + templates,codenote timeline
+OCaml,ocaml/ocaml,AI.md,melissawm registry
+pandas,pandas-dev/pandas,check community registry,melissawm registry
+ASF-umbrella,apache/*,apache.org/legal/generative-tooling,ASF blog
+OpenTelemetry,open-telemetry/community,policies/genai.md,allthingsopen
+Mesa,,docs/submittingpatches.rst,MR 40617 merged
+Fedora,,council policy docs,LWN + council vote
+GCC,gcc-mirror/gcc,gcc wiki + wwwdocs,LWN 1086041 (2026-07-29)
+Debian,,GR abandoned without vote,LWN 972331 + byteiota
+Rust,rust-lang/rust,RFC 3950 open,RFC opened
+Blender,blender/blender,policy drafting,project blog
+FreeBSD,freebsd/freebsd-src,core team drafting,quarterly status report

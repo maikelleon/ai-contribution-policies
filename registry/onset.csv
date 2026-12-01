@@ -1,0 +1,109 @@
+repo,first_date,onset_pr_created,onset_search_date,onset_date,onset_source,gap_days
+BradyAJohnston/MolecularNodes,2026-03-02,2026-03-02,2026-02-10,2026-02-10,issue #1106 in BradyAJohnston/MolecularNodes,20
+CleverRaven/Cataclysm-DDA,2025-03-20,,,2025-03-20,artifact,0
+GNOME/libadwaita,2025-03-03,,,2025-03-03,artifact,0
+GNOME/loupe,2025-02-26,,,2025-02-26,artifact,0
+Homebrew/brew,2026-01-16,2026-01-16,,2026-01-16,artifact,0
+Inochi2D/inochi2d,2025-05-26,,,2025-05-26,artifact,0
+MDAnalysis/mdanalysis,2026-01-01,2026-01-01,,2026-01-01,artifact,0
+OpenTTD/OpenTTD,2025-10-23,2025-08-26,2025-08-26,2025-08-26,introducing pull request,58
+ReactiveX/RxJava,2026-02-23,2026-02-20,2026-02-20,2026-02-20,introducing pull request,3
+TeamNewPipe/NewPipe,2025-12-15,2025-12-16,,2025-12-15,artifact,0
+WordPress/wordpress-develop,2026-02-07,,,2026-02-07,artifact,0
+alacritty/alacritty,2026-05-23,,2026-03-20,2026-03-20,pull-request #8878 in alacritty/alacritty,64
+alibaba/nacos,2026-04-02,2026-04-02,,2026-04-02,artifact,0
+apache/airflow,2025-05-20,2025-05-20,,2025-05-20,artifact,0
+aristocratos/btop,2025-12-04,,,2025-12-04,artifact,0
+astral-sh/ruff,2026-03-13,2026-03-13,,2026-03-13,artifact,0
+astral-sh/uv,2026-03-13,2026-03-13,,2026-03-13,artifact,0
+astropy/astropy-project,2026-02-09,,2025-11-17,2025-11-17,issue #509 in astropy/astropy-project,84
+bcpierce00/unison,2025-11-04,,,2025-11-04,artifact,0
+bevyengine/bevy,2025-10-14,2025-08-14,2025-08-12,2025-08-12,pull-request #2204 in bevyengine/bevy-website,63
+block/goose,2025-09-26,2025-09-26,,2025-09-26,artifact,0
+caddyserver/caddy,2023-04-10,2023-03-31,,2023-03-31,introducing pull request,10
+cilium/cilium,2026-04-30,,2025-05-13,2025-05-13,issue #238 in cilium/community,352
+cloudnative-pg/cloudnative-pg,2026-02-03,2026-02-02,2026-01-23,2026-01-23,pull-request #46 in cloudnative-pg/governance,11
+community-scripts/ProxmoxVE,2026-07-30,,,2026-07-30,artifact,0
+conda/conda,2026-02-24,2026-02-24,2025-05-13,2025-05-13,issue #14834 in conda/conda,287
+curl/curl,2026-05-28,,2025-05-13,2025-05-13,pull-request #17341 in curl/curl,380
+cybertec-postgresql/pgwatch,2026-10-01,2026-09-30,,2026-09-30,introducing pull request,1
+deskflow/deskflow,2026-01-18,,,2026-01-18,artifact,0
+django/django,2025-06-25,,2025-06-11,2025-06-11,pull-request #19552 in django/django,14
+duckdb/duckdb,2025-06-11,2025-06-11,,2025-06-11,artifact,0
+dune3d/dune3d,2026-03-21,,,2026-03-21,artifact,0
+envoyproxy/envoy,2025-12-01,2025-12-01,,2025-12-01,artifact,0
+etcd-io/etcd,2026-01-30,2026-01-30,,2026-01-30,artifact,0
+firefly-iii/firefly-iii,2025-11-06,,,2025-11-06,artifact,0
+flutter/flutter,2026-03-06,,,2026-03-06,artifact,0
+gentoo/gentoo,2024-05-01,,,2024-05-01,artifact,0
+ggml-org/llama.cpp,2025-12-21,2025-12-21,2025-11-30,2025-11-30,pull-request #17625 in ggml-org/llama.cpp,21
+ghostty-org/ghostty,2025-12-12,,2025-08-19,2025-08-19,pull-request #8289 in ghostty-org/ghostty,115
+github/spec-kit,2025-09-20,,,2025-09-20,artifact,0
+go-gitea/gitea,2026-01-30,2026-01-30,,2026-01-30,artifact,0
+godotengine/godot,2026-04-22,2026-04-22,,2026-04-22,artifact,0
+hbons/Bobby,2026-03-08,,,2026-03-08,artifact,0
+home-assistant/core,2025-09-15,2025-09-15,,2025-09-15,artifact,0
+idris-lang/Idris2,2026-04-04,2026-03-26,,2026-03-26,introducing pull request,9
+immich-app/immich,2026-01-06,2026-01-06,,2026-01-06,artifact,0
+influxdata/telegraf,2023-11-28,2023-11-28,,2023-11-28,artifact,0
+jhy/jsoup,2026-04-17,,,2026-04-17,artifact,0
+kornia/kornia,2025-12-30,2025-12-30,,2025-12-30,artifact,0
+kubernetes/kubernetes,2025-05-08,2025-05-11,,2025-05-08,artifact,0
+libsdl-org/SDL,2026-04-10,,2026-04-09,2026-04-09,issue #15350 in libsdl-org/SDL,1
+libsdl-org/SDL_net,2026-05-10,,,2026-05-10,artifact,0
+linkml/linkml,2026-03-30,2026-03-30,2026-02-07,2026-02-07,pull-request #3150 in linkml/linkml,51
+llvm/llvm-project,2026-01-16,2025-08-20,2024-05-03,2024-05-03,pull-request #91014 in llvm/llvm-project,623
+lobsters/lobsters,2025-03-13,,,2025-03-13,artifact,0
+love2d/love,2026-04-16,,,2026-04-16,artifact,0
+matplotlib/matplotlib,2024-06-03,,,2024-06-03,artifact,0
+meilisearch/meilisearch,2026-01-19,2026-01-22,,2026-01-19,artifact,0
+mgba-emu/mgba,2026-01-29,,,2026-01-29,artifact,0
+micropython/micropython,2026-02-19,2026-02-26,,2026-02-19,artifact,0
+microsoft/playwright,2026-04-30,2026-04-30,,2026-04-30,artifact,0
+microsoft/winget-cli,2026-02-17,2026-02-14,,2026-02-14,introducing pull request,3
+moongardenmods/allium,2026-01-28,,,2026-01-28,artifact,0
+nothings/stb,2026-03-18,,,2026-03-18,artifact,0
+numpy/numpy,2026-03-04,,,2026-03-04,artifact,0
+nvim-tree/nvim-tree.lua,2026-02-24,2026-02-23,2026-02-16,2026-02-16,pull-request #3272 in nvim-tree/nvim-tree.lua,8
+ocaml/ocaml,2025-05-24,2025-05-24,,2025-05-24,artifact,0
+open-telemetry/opentelemetry-collector,2025-09-24,2025-08-29,2024-10-15,2024-10-15,issue #2400 in open-telemetry/community,344
+open-webui/open-webui,2026-05-12,,,2026-05-12,artifact,0
+openedx/edx-platform,2026-05-01,,,2026-05-01,artifact,0
+openjdk/jdk,2026-04-09,,,2026-04-09,artifact,0
+openssl/openssl,2026-06-18,,,2026-06-18,artifact,0
+pandas-dev/pandas,2025-11-13,2025-10-02,,2025-10-02,introducing pull request,42
+photoprism/photoprism,2025-09-14,,,2025-09-14,artifact,0
+pola-rs/polars,2026-01-26,2026-01-26,2026-01-05,2026-01-05,pull-request #25956 in pola-rs/polars,21
+prettier/prettier,2026-06-04,2026-06-04,2025-12-29,2025-12-29,pull-request #18543 in prettier/prettier,157
+processing/processing4,2025-11-10,2025-11-10,2025-11-07,2025-11-07,pull-request #1319 in processing/processing4,3
+psf/requests,2026-05-31,,,2026-05-31,artifact,0
+pydata/xarray,2026-04-02,2026-03-26,2026-02-02,2026-02-02,issue #11126 in pydata/xarray,59
+pypa/pip,2026-03-15,2026-02-28,2025-06-05,2025-06-05,issue #13417 in pypa/pip,283
+pytest-dev/pytest,2026-02-21,,,2026-02-21,artifact,0
+python-attrs/attrs,2026-02-21,2026-02-21,,2026-02-21,artifact,0
+python/cpython,2026-05-20,2026-04-09,2024-10-21,2024-10-21,pull-request #1451 in python/devguide,576
+pytorch/pytorch,2026-01-28,,,2026-01-28,artifact,0
+pyvista/pyvista,2026-08-16,2026-08-16,2026-02-11,2026-02-11,pull-request #8319 in pyvista/pyvista,186
+qemu/qemu,2025-06-16,,,2025-06-16,artifact,0
+qutip/qutip,2026-04-27,,,2026-04-27,artifact,0
+sandboxie-plus/Sandboxie,2026-08-08,2026-08-09,,2026-08-08,artifact,0
+scikit-learn/scikit-learn,2025-08-08,2025-06-25,2025-06-24,2025-06-24,pull-request #31643 in scikit-learn/scikit-learn,45
+scipy/scipy,2026-02-19,2026-02-16,2026-02-13,2026-02-13,pull-request #24583 in scipy/scipy,6
+searxng/searxng,2026-03-12,,,2026-03-12,artifact,0
+servo/servo,2025-12-06,2025-12-06,2024-05-15,2024-05-15,pull-request #32287 in servo/servo,570
+sharkdp/fd,2026-04-14,2026-04-14,,2026-04-14,artifact,0
+sphinx-doc/sphinx,2026-06-08,2026-06-07,2026-06-06,2026-06-06,pull-request #14473 in sphinx-doc/sphinx,2
+swc-project/swc,2025-08-21,2025-08-21,,2025-08-21,artifact,0
+sympy/sympy,2026-01-14,,,2026-01-14,artifact,0
+teamtype/teamtype,2026-02-18,,,2026-02-18,artifact,0
+tldraw/tldraw,2026-01-28,2026-01-27,,2026-01-27,introducing pull request,1
+torchgeo/torchgeo,2026-06-19,2026-06-17,2026-04-22,2026-04-22,pull-request #3632 in torchgeo/torchgeo,58
+torvalds/linux,2025-12-23,,,2025-12-23,artifact,0
+traefik/traefik,2026-05-20,,2026-05-05,2026-05-05,pull-request #13101 in traefik/traefik,15
+twentyhq/twenty,2025-07-16,2025-07-16,,2025-07-16,artifact,0
+typescript-eslint/typescript-eslint,2026-07-01,2026-06-29,2025-07-21,2025-07-21,issue #11416 in typescript-eslint/typescript-eslint,345
+wailsapp/wails,2025-12-10,,,2025-12-10,artifact,0
+webpack/webpack,2026-03-14,2026-03-13,,2026-03-13,introducing pull request,1
+x64dbg/x64dbg,2026-06-26,,,2026-06-26,artifact,0
+yt-dlp/yt-dlp,2025-09-21,2025-08-31,,2025-08-31,introducing pull request,21
+zulip/zulip,2025-11-04,2025-11-06,,2025-11-04,artifact,0

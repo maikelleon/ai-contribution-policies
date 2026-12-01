@@ -1,0 +1,135 @@
+id,version,policy_relevant,deontic,disclosure,notes
+A014,2026-03-02,1,P1,required,final — “does not accept any substantial uses”; limited autocomplete/translation; “must always be declared”.
+A019,2025-03-21,1,P0,none,final
+A046,2025-03-02,1,P1,none,final — Narrow translation exception for issues/comments.
+A047,2025-02-26,1,P1,none,final — Narrow translation exception for issues/comments.
+A060,2026-01-16,1,P2,required,final
+A069,2025-05-26,1,P2,none,final
+A199,2026-06-26,1,P2,none,Agent-only ban on creating issues/PRs in organization; fork exception. P2 rather than general prohibition.
+A089,2026-01-01,1,P2,attestation,final
+A110,2025-10-23,1,P1,none,final — Entire AI-generated lines and issue text barred; proofreading allowed.
+A134,2026-02-23,1,P2,none,final
+A147,2025-12-25,1,P1,none,"final — Large AI-generated features/changes generally prohibited; narrower bug-fix, reviewed-code and documentation exceptions."
+A148,2025-12-25,1,offrepo,none,final — Checkbox only acknowledges proposed changes follow linked AI policy.
+A158,2026-02-07,1,P2,required,final
+A001,2026-05-23,1,P0,attestation,final — “No LLMs were used” checkbox.
+A002,2026-04-02,1,P2,required,Significant AI-generated commit requires Assisted-by; AI comments forbidden.
+A164,2026-04-02,1,P2,required,Same adoption-day text as A002; significant commit trailer required.
+A004,2026-01-09,1,P2,attestation,final — Yes checkbox and Generated-by tool name.
+A006,2025-12-04,1,P2,required,final — Majority AI-generated code “must be marked”; dismisses only contributions not understood.
+A007,2026-03-13,1,P2,required,"final — Autonomous agents banned, assisted coding permitted; quoted AI context “must be ... disclosed as such”."
+A008,2026-03-05,1,P2,none,final
+A009,2025-11-05,1,P0,none,final
+A010,2025-10-14,1,P1,none,final — All generated contributions barred except trivial predictions/autocomplete (footnote 1).
+A011,2025-10-14,1,P1,none,final — Same text; trivial predictions/autocomplete exception.
+A012,2025-10-14,1,P1,none,final — “Majority AI-Generated PRs cannot be merged”; triage label is not contributor disclosure.
+A013,2025-09-26,1,P2,none,final
+A015,2023-04-10,1,P2,requested,final — “As a courtesy ... kindly ask that you disclose”.
+A018,2026-05-11,1,P2,required,final — Non-trivial preparation must be reported as a condition of acceptable use; substantive AI communication barred.
+A023,2026-02-02,1,P2,requested,final — “we ask that you disclose it” and “Please add the trailer”; significant use only.
+A025,2026-07-30,1,P2,attestation,final — Select exactly one AI-use checkbox; agent model/reasoning requested in description.
+A172,2026-02-23,1,P0,none,Review-specific prohibition: automated AI code review is not permitted. Coding suggestions/chat are separate; D3 reflects review scope.
+A028,2026-06-02,1,P2,none,final
+A175,2026-10-01,1,P2,required,"Every AI-assisted PR, issue or comment must name the tool."
+A029,2026-01-19,1,P2,attestation,final — Dedicated Use Of AI Disclosure template field asks how AI tools were used.
+A030,2026-01-08,1,P2,attestation,final
+A031,2025-06-11,1,P1,none,final
+A033,2026-03-21,1,P0,none,final
+A034,2025-12-01,1,P2,requested,final
+A035,2026-02-02,1,P2,requested,final — “please disclose”; also requests agent prompt.
+A181,2025-11-06,1,P2,required,Must disclose model/tool in Assisted-by commit footer.
+A037,2026-03-06,1,offrepo,none,"final — Checkbox acknowledges reading/understanding policy or non-use; does not distinguish which. Template acknowledgement, not attestation; no generated-code stance stated."
+A039,2024-05-08,1,P0,attestation,final
+A040,2025-12-21,1,P2,required,Mandates disclosure of any AI usage in PRs; mark AI-generated code.
+A043,2025-12-12,1,P2,required,final — Even primarily AI-written code can be accepted; media barred; trivial autocomplete exempt from disclosure.
+A045,2025-09-21,1,P2,none,final
+A185,2026-02-14,1,P2,required,Agent must start issue/PR comments with authorship attribution.
+A049,2026-05-11,1,P2,required,final — “Use of AI must be disclosed” in general template instructions.
+A052,2026-03-08,1,P1,none,final — Narrow translation exception.
+A053,2025-09-15,1,P2,none,final
+A065,2026-04-04,1,P0,none,final
+A066,2026-01-06,1,P2,required,"final — “Generally discourage” fully generated PRs, but “Clearly state” use."
+A067,2023-11-28,1,P0,attestation,final
+A068,2023-11-28,1,P0,none,final
+A071,2026-04-17,1,P1,required,final — Code generated in whole or part barred; machine translation permitted with original text required.
+A072,2025-12-30,1,P2,none,final
+A196,2025-12-30,1,P2,none,AI assistance allowed with human oversight and validation; no disclosure rule.
+A075,2025-05-23,1,P2,requested,final — “please explain” automated-tool use in PR description.
+A078,2026-04-15,1,P0,required,Reject any amount of AI-generated code; must disclose such code nonetheless.
+A079,2026-05-10,1,P0,none,AI may identify issues; solutions must be authored by humans.
+A081,2026-03-30,1,P2,none,final
+A082,2026-01-16,1,P2,requested,"final — “expected to ... label”; “should note tool usage”; human-reviewed work allowed, autonomous actions banned."
+A083,2025-03-13,1,P0,none,final
+A086,2026-04-17,1,P0,attestation,final
+A087,2024-11-25,1,P2,none,final
+A092,2026-01-26,1,P2,required,final
+A094,2026-01-30,1,P0,none,final
+A095,2026-03-03,1,P2,attestation,final
+A096,2026-04-30,1,P2,none,final — Low-quality/unreviewed AI submissions closed; approved work allowed.
+A206,2026-09-22,1,P2,none,Explicitly permits AI assistance; human fully accountable and review confirmed.
+A097,2026-01-29,1,P0,none,final
+A098,2026-03-18,1,P0,requested,final — “please confirm that you've adhered to this notice”.
+A099,2026-03-08,1,P2,required,final
+A101,2026-02-23,1,P2,required,final — Description “must ... clearly state which AI was used”.
+A102,2026-01-21,1,P2,required,final — Disclosure of near-entirely automated sections: “This demand applies”; small edits exempt.
+A103,2026-01-21,1,P2,requested,final — “we ask that you disclose”; “Please mention which tool”.
+A105,2026-06-01,1,P2,none,"final — Checkbox confirms human-written OR reviewed/tested, not which; no disclosure of use."
+A106,2026-05-01,1,P2,required,final — “Disclose AI use explicitly”; only listed tools allowed; supervised work accepted.
+A108,2026-04-09,1,offrepo,none,final — Policy acknowledgement only; no declaration of AI use or substantive stance.
+A109,2026-06-22,1,P2,required,final
+A111,2026-01-27,1,P2,required,final
+A112,2026-03-06,1,P1,none,final — “do not accept fully AI-generated pull requests”; supporting tasks allowed.
+A113,2026-01-26,1,P2,required,final — Code allowed under conditions; non-code generated media/text prohibited.
+A114,2026-06-04,1,P2,attestation,final
+A115,2025-11-10,1,P1,none,Fully AI-generated PRs not accepted; assistive use only. Policy text in analysis files is not disclosure.
+A213,2025-11-10,1,P1,none,Same adoption-day text as A115.
+A116,2026-05-31,1,P2,prohibited_attribution,final — LLM co-author tags forbidden; supervised AI use permitted.
+A118,2026-04-02,1,P2,attestation,final
+A119,2026-04-02,1,P2,none,final
+A121,2026-03-15,1,P2,prohibited_attribution,final — “must remove any LLM co-author tags”; no positive disclosure requirement.
+A123,2026-03-04,1,P2,attestation,final — Purely agentic contributions banned; explicit AI-use yes/no checkboxes.
+A124,2026-03-04,1,P2,required,"final — “Purely agentic” defined as no meaningful human review/oversight; autonomous-only ban, not blanket ban on generated code."
+A125,2026-02-21,1,P2,prohibited_attribution,final — LLM co-author tags forbidden; assisted work allowed.
+A129,2026-01-28,1,P2,none,"final — Encourages AI, with human accountability and restrictions on issue content."
+A215,2026-08-16,1,P2,requested,"Disclosure appreciated, not required; contributor accountable."
+A131,2025-06-24,1,P1,none,final — Declines content generated by AI; exception requests evaluated case by case subject to licensing clarity. Research/debugging outside output allowed.
+A132,2026-05-11,1,P2,attestation,final — Dedicated disclosure section requests model/tool and how used.
+A133,2026-05-11,1,P2,required,"final — Mandatory disclosure; Co-authored-by forbidden, Assisted-by permitted."
+A217,2026-08-09,1,P2,none,Unverified AI security reports forbidden; user authorization before git operations.
+A135,2025-08-08,1,P2,none,"final — “unless” human review, understanding, context requirements met; no general ban on assisted work."
+A136,2026-02-19,1,P2,attestation,final — Dedicated field asks how used or “No AI tools used”.
+A137,2026-02-19,1,P2,required,final
+A139,2026-03-12,1,P1,required,final — “AI should never be the main author”; human contribution must be reasonably larger.
+A142,2026-04-23,1,P2,required,"final — “must indicate that an AI tool was used, and to what extent”."
+A143,2026-06-09,1,P2,attestation,final — Dedicated field asks how used or “No AI tools used”; human submission required.
+A144,2026-06-09,1,P2,required,final
+A224,2026-11-07,1,P2,none,Bulk automated issues redirected to separate repository; no AI disclosure. Human issue-author credit is not AI attribution.
+A145,2026-01-28,1,P2,attestation,final — Dedicated field discloses substantial AI-generated code/text or is left blank.
+A146,2026-01-28,1,P2,none,"final — High-quality AI-assisted patches may be accepted; mostly generated contributions discouraged, new contributors likely closed."
+A149,2026-02-25,1,P2,attestation,final
+A150,2026-02-25,1,P2,requested,final — “we expect you to disclose its usage” (no mandatory wording).
+A151,2026-01-28,1,closed_intake,none,"final — “not accepting pull requests from external contributors”; all outside PRs automatically closed, no specific AI-use disclosure."
+A152,2026-06-19,1,P1,attestation,"final — Template distinguishes no AI, assisted and “AI-generated”; last category closed immediately; AI-assisted work accepted."
+A153,2026-02-10,1,P2,requested,final — “should include an Assisted-by tag”; AI agents must not add Signed-off-by tags.
+A154,2026-05-27,1,P2,required,Substantial AI assistance must be declared via Assisted-by trailer.
+A227,2026-05-27,1,P2,required,Same adoption-day text as A154.
+A229,2026-08-19,1,P2,prohibited_attribution,AI attribution in commits prohibited; CI rejects AI coauthor/generated-with lines.
+A155,2026-07-01,1,offrepo,none,"final — Conditional policy acknowledgement, not an AI-use declaration; no stance stated."
+A230,2026-07-29,1,P2,required,Required dedicated taliesin-ai commit identity interpreted as disclosure; manual confirmation before push.
+A233,2026-03-30,1,P2,prohibited_attribution,Agent instructions prohibit all Co-authored-by lines; interpreted as prohibited attribution in agent context (not explicitly AI-specific).
+A159,2026-06-25,1,P2,required,final — Autonomous submissions barred; AI chat excerpts must be identified as AI-generated.
+A160,2025-09-21,1,P1,none,"final — Proofreading permitted, entire AI-generated code lines and issue text prohibited."
+A162,2025-11-06,1,P2,required,final — Human review/test required; quoted LLM answers must be in quote blocks to distinguish AI output.
+R01,2025-05-15,1,P2,required,Must reveal AI use in issue/security reports; code accepted subject to standards; translation disclosure weaker.
+R02,2025-08-19,1,P2,required,Any AI assistance must be disclosed; trivial tab completion exempt.
+R03,2024-09-10,1,P2,none,AI contributions permitted if licensable; no disclosure requirement.
+R04,2024-11-08,1,P2,requested,Use permitted with human judgment; should be clear about AI. Discretionary closure; no categorical prohibition.
+R05,2025-12-30,1,P2,none,Only submit understood/tested code; low-quality AI content closed.
+R06,2025-07-10,1,P2,none,"LLM-generated slop marked spam, not all AI output prohibited."
+R07,2024-10-22,1,P2,none,Judgment required; maintainers may close unproductive fully generated issues/PRs; not a categorical ban.
+R08,2026-02-11,1,P2,none,References Python guide but adds responsibility and quality norm; not a bare pointer.
+R09,2024-06-19,1,P2,none,Fully automated submissions disallowed; autonomous-only ban treated P2 per D3.
+R10,2024-06-27,1,P0,none,All AI-generated content forbidden.
+R11,2026-02-26,1,P2,requested,Human review and accountability required; significant AI assistance disclosure encouraged.
+R12,2026-03-24,1,P2,requested,Disclosure of LLM-generated comments appreciated; translation exception.
+R13,2025-08-25,1,P2,required,Include an AI disclosure; self-review and smaller PRs required.

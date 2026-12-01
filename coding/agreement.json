@@ -1,0 +1,25 @@
+{
+ "rows": 134,
+ "rows_without_relevance_code": [],
+ "family": {
+  "repositories": 112,
+  "agree": 100,
+  "alpha": 0.839
+ },
+ "alpha": {
+  "policy_relevant": 1.0,
+  "deontic": 0.807,
+  "disclosure": 0.805
+ },
+ "pairs": {
+  "policy_relevant": 134,
+  "deontic": 134,
+  "disclosure": 134
+ },
+ "agree": {
+  "policy_relevant": 134,
+  "deontic": 122,
+  "disclosure": 116
+ },
+ "rows_with_disagreement": 28
+}
